@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "8a768478-ef65-4c64-8db9-24cec82c46b3",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "14b970cabe7d4a1e6e65e1a545482bb57561e2ca0a28d063cd8298f0bd0b3956",
+    "category": "compile",
+    "executable": "python3",
+    "startedAt": "2026-12-01T09:06:15.335Z",
+    "finishedAt": "2026-12-01T09:09:18.723Z",
+    "durationMs": 183331.534334,
+    "exitCode": 0,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "args": [
+      "tools/beta.py",
+      "archive",
+      "--build",
+      "10",
+      "--apply"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "tools/beta.py",
+    "archive",
+    "--build",
+    "10",
+    "--apply"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 0,
+  "startedAt": "2026-12-01T09:06:15.335Z",
+  "finishedAt": "2026-12-01T09:09:18.723Z",
+  "durationMs": 183331.534334
+}

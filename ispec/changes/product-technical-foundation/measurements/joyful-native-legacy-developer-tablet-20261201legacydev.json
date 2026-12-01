@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "ac692626-7575-416e-be62-e4fb47b6601b",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "5a2f78cfb7bb95c4d46b62b9f2f7700a885e0f30962cfab7dd8363321d6fe4ce",
+    "category": "e2e",
+    "executable": "python3",
+    "startedAt": "2026-12-01T09:21:47.328Z",
+    "finishedAt": "2026-12-01T09:22:11.623Z",
+    "durationMs": 24251.610667,
+    "exitCode": 0,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "args": [
+      "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/run-legacy-developer-native.py",
+      "legacydevtablet20261201a",
+      "--device",
+      "tablet"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/run-legacy-developer-native.py",
+    "legacydevtablet20261201a",
+    "--device",
+    "tablet"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 0,
+  "startedAt": "2026-12-01T09:21:47.328Z",
+  "finishedAt": "2026-12-01T09:22:11.623Z",
+  "durationMs": 24251.610667
+}

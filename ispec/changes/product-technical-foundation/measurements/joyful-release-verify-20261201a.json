@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "38659e10-5088-4bb5-8906-091f9fbde067",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "60c21298b89ed2f94ea69254cbade07ea9714c9e5efe7a953d9cc09f04d29f4a",
+    "category": "e2e",
+    "executable": "python3",
+    "startedAt": "2026-12-01T09:14:23.600Z",
+    "finishedAt": "2026-12-01T09:14:51.402Z",
+    "durationMs": 27769.231792000002,
+    "exitCode": 0,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "args": [
+      "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/report-build10.py"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/report-build10.py"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 0,
+  "startedAt": "2026-12-01T09:14:23.600Z",
+  "finishedAt": "2026-12-01T09:14:51.402Z",
+  "durationMs": 27769.231792000002
+}

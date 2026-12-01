@@ -1,0 +1,477 @@
+{
+  "status": "CURRENT_RELEASE_SCOPE_IMPLEMENTED_AND_INTERNAL_TESTFLIGHT_READY",
+  "version": "0.2.0",
+  "build": "10",
+  "baseCommit": "ce3f37d86933d3909567f5977fb52679c60893e2",
+  "scope": "Default easy-fishing behaviour and developer access, cache/HUD/input reuse, scoped rule/Play checks, dual actual Metal Simulator UI/restarts, and own internal TestFlight delivery. Full art/science/child/physical and historical audit remain open.",
+  "editor": {
+    "passed": 92,
+    "receipt": "measurements/joyful-editor-20261201e.json"
+  },
+  "play": {
+    "passed": 9,
+    "suites": {
+      "play-joyful-f-tests.xml": {
+        "total": "1",
+        "passed": "1",
+        "failed": "0",
+        "duration": "190.9702521"
+      },
+      "play-immersive-f-tests.xml": {
+        "total": "6",
+        "passed": "6",
+        "failed": "0",
+        "duration": "30.0780387"
+      },
+      "play-developer-f-tests.xml": {
+        "total": "1",
+        "passed": "1",
+        "failed": "0",
+        "duration": "18.9024839"
+      },
+      "play-world-f-tests.xml": {
+        "total": "1",
+        "passed": "1",
+        "failed": "0",
+        "duration": "5.7463043"
+      }
+    }
+  },
+  "flow": {
+    "catches": 20,
+    "points": 3823,
+    "habitats": [
+      "bay",
+      "channel",
+      "slope"
+    ],
+    "minSimulationSeconds": 7.233327865600586,
+    "maxSimulationSeconds": 7.433327674865723,
+    "maximumHudRatio": 0.13908854126930237,
+    "cachedModelLimit": 4,
+    "actualModelReuses": 9,
+    "headlessPerformanceSamples": 0
+  },
+  "productionFishAssets": "Restored exactly from ce3f37d; failed low-LOD candidate and executed tools retained locally, not adopted",
+  "native": {
+    "status": "PASS",
+    "sourceCommit": "668a24290fc337547b2d5721901ec2459b037820",
+    "sourceDigest": "e5437c656de59edcd267feb2d3682f43de5539cabae537e94650baa37560006f",
+    "appDigest": "97ef5701d28d14b79cee9ab62e1561019efae4ee3602d96ed848b58791272fd8",
+    "devices": [
+      {
+        "device": "phone",
+        "runtime": "iOS26.2",
+        "realCatches": 20,
+        "points": 4219,
+        "frameSamples": 11606,
+        "medianFrameMs": 16.66808319091797,
+        "p95FrameMs": 18.20233154296875,
+        "maxFrameMs": 1715.5252685546875,
+        "maximumHudRatio": 0.12227564305067062,
+        "cachedModels": 4,
+        "actualReuses": 9,
+        "screenshots": 6,
+        "restartSavedBytesUnchanged": true,
+        "legacySyntheticSave": {
+          "catches": 26,
+          "points": 4687,
+          "unchanged": true
+        },
+        "developer": {
+          "phases": [
+            {
+              "phase": "enable",
+              "status": "PASS",
+              "checks": 266,
+              "failures": [],
+              "captures": 26,
+              "pngFiles": 26,
+              "points": 0,
+              "catches": 0
+            },
+            {
+              "phase": "disable",
+              "status": "PASS",
+              "checks": 58,
+              "failures": [],
+              "captures": 8,
+              "pngFiles": 8,
+              "points": 0,
+              "catches": 0
+            },
+            {
+              "phase": "normal-restart",
+              "status": "PASS",
+              "checks": 44,
+              "failures": [],
+              "captures": 6,
+              "pngFiles": 6,
+              "points": 0,
+              "catches": 0
+            }
+          ],
+          "normalFilesUnchanged": true,
+          "normalPoints": 0,
+          "testPoints": 266,
+          "testCatches": 1,
+          "testObservations": 3,
+          "finalSelected": false
+        }
+      },
+      {
+        "device": "tablet",
+        "runtime": "iOS26.2",
+        "realCatches": 20,
+        "points": 3953,
+        "frameSamples": 11616,
+        "medianFrameMs": 16.66728973388672,
+        "p95FrameMs": 18.106958389282227,
+        "maxFrameMs": 1848.764892578125,
+        "maximumHudRatio": 0.04554738476872444,
+        "cachedModels": 4,
+        "actualReuses": 8,
+        "screenshots": 6,
+        "restartSavedBytesUnchanged": true,
+        "legacySyntheticSave": {
+          "catches": 26,
+          "points": 5417,
+          "unchanged": true
+        },
+        "developer": {
+          "phases": [
+            {
+              "phase": "enable",
+              "status": "PASS",
+              "checks": 266,
+              "failures": [],
+              "captures": 26,
+              "pngFiles": 26,
+              "points": 0,
+              "catches": 0
+            },
+            {
+              "phase": "disable",
+              "status": "PASS",
+              "checks": 58,
+              "failures": [],
+              "captures": 8,
+              "pngFiles": 8,
+              "points": 0,
+              "catches": 0
+            },
+            {
+              "phase": "normal-restart",
+              "status": "PASS",
+              "checks": 44,
+              "failures": [],
+              "captures": 6,
+              "pngFiles": 6,
+              "points": 0,
+              "catches": 0
+            }
+          ],
+          "normalFilesUnchanged": true,
+          "normalPoints": 0,
+          "testPoints": 244,
+          "testCatches": 1,
+          "testObservations": 3,
+          "finalSelected": false
+        }
+      }
+    ],
+    "manual": {
+      "status": "PASS",
+      "sourceCommit": "668a24290fc337547b2d5721901ec2459b037820",
+      "devices": [
+        {
+          "device": "phone",
+          "viewed": [
+            "flow/joyful-ready.png",
+            "flow/joyful-hooked.png",
+            "flow/joyful-first-fish.png",
+            "flow/joyful-save-retry.png",
+            "restart-home.png",
+            "legacy-home.png",
+            "developer/enable/pages-developer-unlocked-preparation.png",
+            "developer/enable/pages-developer-enable-confirmation.png",
+            "developer/disable/pages-developer-normal-restored.png"
+          ],
+          "observed": "Cast/retrieve icons with readable Chinese labels; result choices stay in bottom edge and fish/central scene remain clear. Failed-save notice is readable and fish remains visible. Art remains prototype/partial.",
+          "restartVisiblePoints": 4219,
+          "legacyVisiblePoints": 4687,
+          "modeSwitchObserved": "All seas open; confirmation explains isolated progress; closing restores 900/1800 point thresholds."
+        },
+        {
+          "device": "tablet",
+          "viewed": [
+            "flow/joyful-ready.png",
+            "flow/joyful-first-fish.png",
+            "flow/joyful-save-retry.png",
+            "restart-home.png",
+            "legacy-home.png",
+            "developer/enable/pages-developer-unlocked-preparation.png",
+            "developer/disable/pages-developer-normal-restored.png"
+          ],
+          "restartVisiblePoints": 3953,
+          "legacyVisiblePoints": 5417,
+          "observed": "Result and retry text remain at lower edge; full fish and central scene visible. All seas open in developer mode; normal thresholds restore on close. Menus retain pause. Art remains prototype/partial."
+        }
+      ],
+      "scope": "Selected original captures and their visible updates reviewed by root; remaining screenshots checked by runtime layout/render assertions. No physical or OS-touch acceptance."
+    },
+    "scope": "Actual Metal rendering and visible EventSystem UI on fresh owned phone/tablet iOS26.2 QA devices, with separate process restarts and synthetic old saves. Frame timings include QA/screenshot overhead and have no before/after baseline. Not physical FPS, actual OS touch, child, science or final art acceptance.",
+    "runtimeHistory": "Initial iOS26.2 launches stalled before game probes; failures and owned system-service dyld sample retained. Non-forced cache readiness check completed; later iOS26.2 launch worked with explicit arm64. Exact cause not established. Official iOS27.2 runtime download completed, but default and isolated device creation reported missing runtime path; it was not used for acceptance. No shared service restart or old runtime/device erasure.",
+    "oldDeveloperCompatibility": [
+      {
+        "device": "phone",
+        "oldSourceCommit": "1615a96f748cf37c62d6327f4dda8666c607bb35",
+        "oldSelectedDeveloperProfile": true,
+        "oldCatches": 0,
+        "oldPoints": 0,
+        "oldObservations": 3,
+        "phases": [
+          {
+            "phase": "disable",
+            "status": "PASS",
+            "checks": 58,
+            "failures": [],
+            "captures": 8,
+            "pngFiles": 8,
+            "points": 0,
+            "catches": 0
+          },
+          {
+            "phase": "normal-restart",
+            "status": "PASS",
+            "checks": 44,
+            "failures": [],
+            "captures": 6,
+            "pngFiles": 6,
+            "points": 0,
+            "catches": 0
+          }
+        ],
+        "newRealCatches": 1,
+        "newTestPoints": 246,
+        "normalPrimaryAndBackupByteIdentical": true,
+        "oldOriginalFilesUnchanged": true,
+        "oldObservationsPreservedExactly": true,
+        "finalDeveloperSelected": false,
+        "scope": "Unmodified archived profile files seeded into a fresh synthetic QA save root. Actual UI adds one real catch and disables/restarts/reenables; no progress or mode-flag injection."
+      },
+      {
+        "device": "tablet",
+        "oldSourceCommit": "1615a96f748cf37c62d6327f4dda8666c607bb35",
+        "oldSelectedDeveloperProfile": true,
+        "oldCatches": 0,
+        "oldPoints": 0,
+        "oldObservations": 3,
+        "phases": [
+          {
+            "phase": "disable",
+            "status": "PASS",
+            "checks": 58,
+            "failures": [],
+            "captures": 8,
+            "pngFiles": 8,
+            "points": 0,
+            "catches": 0
+          },
+          {
+            "phase": "normal-restart",
+            "status": "PASS",
+            "checks": 41,
+            "failures": [],
+            "captures": 6,
+            "pngFiles": 6,
+            "points": 0,
+            "catches": 0
+          }
+        ],
+        "newRealCatches": 1,
+        "newTestPoints": 258,
+        "normalPrimaryAndBackupByteIdentical": true,
+        "oldOriginalFilesUnchanged": true,
+        "oldObservationsPreservedExactly": true,
+        "finalDeveloperSelected": false,
+        "scope": "Unmodified archived profile files seeded into a fresh synthetic QA save root. Actual UI adds one real catch and disables/restarts/reenables; no progress or mode-flag injection."
+      }
+    ]
+  },
+  "testFlight": {
+    "status": "INTERNAL_GROUP_READY",
+    "version": "0.2.0",
+    "build": "10",
+    "apple": {
+      "appId": "6838308856",
+      "bundleId": "com.arthur.OceanAngler",
+      "version": "0.2.0",
+      "build": "10",
+      "processingState": "VALID",
+      "buildId": "efa493c4-e061-4d6a-a383-22800acde45a",
+      "actualInstallation": "NOT_RUN",
+      "internalBuildState": "IN_BETA_TESTING"
+    },
+    "testerCount": 2,
+    "arthurTesterEmail": "arthur.wang.wsx@gmail.com",
+    "arthurTesterState": "INVITED",
+    "notesVerified": true,
+    "actualTestFlightInstallation": "NOT_RUN"
+  },
+  "personalPhone": "NOT_TOUCHED",
+  "fullProductArt": "PARTIAL",
+  "documentation": "docs/52-joyful-fishing-release.md",
+  "sourceDigest": "e5437c656de59edcd267feb2d3682f43de5539cabae537e94650baa37560006f",
+  "preFreezeAudit": {
+    "status": "PASS_SCOPED_PRE_FREEZE_AUDIT",
+    "baselineMeasurementsPreserved": 1895,
+    "endedNewMeasurementsBeforeThisAudit": 29,
+    "retainedNonzero": 6,
+    "serialAndAttemptBinding": true,
+    "receiptCommandsAndExitCodesMatched": true,
+    "originalProductionAssetsExact": [
+      "art/source/bluefin/Bluefin.blend",
+      "art/source/bluefin/build-report.json",
+      "game/Assets/OceanAngler/Art/Bluefin/Bluefin.fbx",
+      "game/Assets/OceanAngler/Resources/JournalEnvelopes.json"
+    ],
+    "failedCandidateBytesAndExecutedCoreToolsPreserved": true,
+    "globalHistoricalAudit": "NOT_CLAIMED_COMPLETE"
+  },
+  "source": {
+    "sourceCommit": "668a24290fc337547b2d5721901ec2459b037820",
+    "sourceDigest": "e5437c656de59edcd267feb2d3682f43de5539cabae537e94650baa37560006f",
+    "projectSettingsSha256": "ac7e90b1e24c97759b698e9b1dbe255c412994af8c2b1a968fc599a745235ede",
+    "version": "0.2.0",
+    "build": "10"
+  },
+  "sourceCi": {
+    "conclusion": "success",
+    "headSha": "668a24290fc337547b2d5721901ec2459b037820",
+    "status": "completed",
+    "url": "https://github.com/arthurwangwsx-code/OceanAngler/actions/runs/46605423333"
+  },
+  "startupReviewRegression": {
+    "result": "Passed",
+    "total": "1",
+    "passed": "1",
+    "failed": "0",
+    "duration": "191.1598626",
+    "receipt": "measurements/joyful-play-joyful-20261201g.json",
+    "scope": "Re-ran actual twenty-catch/scene-reload test after four QA startup/layout wait lines; other gameplay source unchanged from F suite."
+  },
+  "images": [
+    {
+      "file": "reports/joyful-fishing/phone-catch.png",
+      "sha256": "82be2205d1f5a5172970f8f63ed380b94a9e03052e08a19d5de44a1a58e4ac48",
+      "scope": "Original own-game render on synthetic QA Simulator; no device UI/log or personal media; no edits"
+    },
+    {
+      "file": "reports/joyful-fishing/phone-developer-unlocked.png",
+      "sha256": "bb9daf3635dd87a01ef7d15bb297ac9d504b6f5487b6bb0d421b54e40895446f",
+      "scope": "Original own-game render on synthetic QA Simulator; no device UI/log or personal media; no edits"
+    },
+    {
+      "file": "reports/joyful-fishing/tablet-catch.png",
+      "sha256": "9ebf960ac589d27b089f63b1fffdb3393abd135fed5523a9360b559bf338bb68",
+      "scope": "Original own-game render on synthetic QA Simulator; no device UI/log or personal media; no edits"
+    },
+    {
+      "file": "reports/joyful-fishing/tablet-developer-unlocked.png",
+      "sha256": "a4f48e3793d8e284efc55933e202b814ec8bda1e746d98512f6068184eb6ebf7",
+      "scope": "Original own-game render on synthetic QA Simulator; no device UI/log or personal media; no edits"
+    }
+  ],
+  "finalScopedAudit": {
+    "status": "PASS_SCOPED_PRE_FREEZE_AUDIT",
+    "baselineMeasurementsPreserved": 1895,
+    "endedNewMeasurementsBeforeThisAudit": 73,
+    "retainedNonzero": 17,
+    "serialAndAttemptBinding": true,
+    "receiptCommandsAndExitCodesMatched": true,
+    "originalProductionAssetsExact": [
+      "art/source/bluefin/Bluefin.blend",
+      "art/source/bluefin/build-report.json",
+      "game/Assets/OceanAngler/Art/Bluefin/Bluefin.fbx",
+      "game/Assets/OceanAngler/Resources/JournalEnvelopes.json"
+    ],
+    "failedCandidateBytesAndExecutedCoreToolsPreserved": true,
+    "globalHistoricalAudit": "NOT_CLAIMED_COMPLETE"
+  },
+  "retention": {
+    "status": "PASS_TASK_GENERATED_RETENTION",
+    "sourceCommit": "668a24290fc337547b2d5721901ec2459b037820",
+    "records": [
+      {
+        "path": "build/OceanAngler-9.xcarchive",
+        "originReceipt": ".local/beta/9/archive.json",
+        "sourceCommit": "5e4f9700468e045bac40e631f5ab018a5f8e6ad7",
+        "taskOwnedScratch": false,
+        "entries": 74,
+        "manifestSha256": "f1a41c1e42fc261e8fd608609a039afa6ea2fda6f5c7ea79aad253513e23e160",
+        "logicalBytes": 783357220,
+        "checks": "Known generated output; owner, ignored/untracked, current hash/manifest, source provenance, age or current-task ownership, no open files",
+        "removed": true
+      },
+      {
+        "path": "build/TestFlight-9-export",
+        "originReceipt": ".local/beta/9/export.json",
+        "sourceCommit": "5e4f9700468e045bac40e631f5ab018a5f8e6ad7",
+        "taskOwnedScratch": false,
+        "entries": 4,
+        "manifestSha256": "112f347d813a39e634794ab3af56d8438a915e4be56db153506f04685267c5e2",
+        "logicalBytes": 117073940,
+        "checks": "Known generated output; owner, ignored/untracked, current hash/manifest, source provenance, age or current-task ownership, no open files",
+        "removed": true
+      },
+      {
+        "path": ".local/hero-surface-qa/retained-source2ac/ProductName.app",
+        "originReceipt": ".local/hero-surface-qa/retained-source2ac/app-original.json",
+        "sourceCommit": "2ac60df02e556efde5d53f4ac4c767ea0a0ee324",
+        "taskOwnedScratch": false,
+        "entries": 50,
+        "manifestSha256": "d530ac090e6ef38ab8d241615826e65eabbc22f79b59b6b975e61e7d88c3194f",
+        "logicalBytes": 256610529,
+        "checks": "Known generated output; owner, ignored/untracked, current hash/manifest, source provenance, age or current-task ownership, no open files",
+        "removed": true
+      },
+      {
+        "path": ".local/joyful-qa/retained-export-before10",
+        "originReceipt": ".local/joyful-qa/retained-export-before10.json",
+        "sourceCommit": null,
+        "taskOwnedScratch": true,
+        "entries": 3259,
+        "manifestSha256": "672993fedac79c0d7f7dfe1cb78d14ad079c13f20b38c62693ef769b4ab444c1",
+        "logicalBytes": 978182948,
+        "checks": "Known generated output; owner, ignored/untracked, current hash/manifest, source provenance, age or current-task ownership, no open files",
+        "removed": true
+      },
+      {
+        "path": ".local/joyful-qa/retained-export-before10d",
+        "originReceipt": ".local/joyful-qa/retained-export-before10d.json",
+        "sourceCommit": null,
+        "taskOwnedScratch": true,
+        "entries": 3260,
+        "manifestSha256": "4b0f67af5c5cc81882432430be12eeaae97146c2b26d7c3200597f159eaf85ae",
+        "logicalBytes": 979971699,
+        "checks": "Known generated output; owner, ignored/untracked, current hash/manifest, source provenance, age or current-task ownership, no open files",
+        "removed": true
+      }
+    ],
+    "skipped": [
+      {
+        "path": "build/ios-simulator-developermode20261125a",
+        "reason": "Changed since original generated-export receipt; retained for separate provenance review"
+      }
+    ],
+    "measuredFreeGB": 394.356506624,
+    "sourceWipKeysSavedProfilesFailureEvidenceAndQADeviceIdsRetained": true,
+    "ios272RuntimeRetained": "Shared runtime is referenced by another active project test target; no runtime or shared service removed",
+    "historicExactBinariesNotGuaranteed": true
+  },
+  "finalChecks": {
+    "status": "PASS_FINAL_SCOPED_CHECKS",
+    "storageRun": "run-0fb00f39f6dd45c6acbc60bf25b44eb9"
+  }
+}

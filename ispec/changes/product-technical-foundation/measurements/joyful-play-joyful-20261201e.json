@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "4457f0f2-5dbb-43cc-978c-bdc1ad56eb7a",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "5e646a4896fbd94540f23d7f1e3880284c3cdae67133dcfba17fab51b85b1618",
+    "category": "test",
+    "executable": "python3",
+    "startedAt": "2026-12-01T06:53:54.476Z",
+    "finishedAt": "2026-12-01T06:57:14.043Z",
+    "durationMs": 199533.424042,
+    "exitCode": 0,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "args": [
+      "tools/game.py",
+      "tests",
+      "--test-platform",
+      "PlayMode",
+      "--test-filter",
+      "JoyfulFishingFlowTests",
+      "--label",
+      "joyfulplayjoyful20261201e"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "tools/game.py",
+    "tests",
+    "--test-platform",
+    "PlayMode",
+    "--test-filter",
+    "JoyfulFishingFlowTests",
+    "--label",
+    "joyfulplayjoyful20261201e"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 0,
+  "startedAt": "2026-12-01T06:53:54.476Z",
+  "finishedAt": "2026-12-01T06:57:14.043Z",
+  "durationMs": 199533.424042
+}

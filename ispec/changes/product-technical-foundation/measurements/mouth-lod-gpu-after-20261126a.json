@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "828b09de-d7c8-447b-aae9-ace6fcd1035a",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "af4c4019470256673a62d8751a554930946e03605ac07b81a3ca5d5c7955af87",
+    "category": "e2e",
+    "executable": "python3",
+    "startedAt": "2026-11-25T18:31:20.049Z",
+    "finishedAt": "2026-11-25T18:31:32.656Z",
+    "durationMs": 12579.738458,
+    "exitCode": 0,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "args": [
+      "tools/game.py",
+      "mouth-topology-review",
+      "--review-target",
+      "ios",
+      "--label",
+      "mouthtopologyafter20261126a"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "tools/game.py",
+    "mouth-topology-review",
+    "--review-target",
+    "ios",
+    "--label",
+    "mouthtopologyafter20261126a"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 0,
+  "startedAt": "2026-11-25T18:31:20.049Z",
+  "finishedAt": "2026-11-25T18:31:32.656Z",
+  "durationMs": 12579.738458
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "696cbae3-ad54-4127-8511-c6aef03a8c18",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "b611f3d439bf51cbe4b2e9a49c435ecdd4e2d4cb9bbbdf2e71ebba855d6276c9",
+    "category": "e2e",
+    "executable": "python3",
+    "startedAt": "2026-12-01T08:50:55.521Z",
+    "finishedAt": "2026-12-01T08:50:56.232Z",
+    "durationMs": 660.4457499999999,
+    "exitCode": 1,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "args": [
+      "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/prepare-isolated-272.py"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/prepare-isolated-272.py"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 1,
+  "startedAt": "2026-12-01T08:50:55.521Z",
+  "finishedAt": "2026-12-01T08:50:56.232Z",
+  "durationMs": 660.4457499999999
+}

@@ -2,10 +2,13 @@
   "bundleId": "com.arthur.OceanAngler",
   "appId": "6838308856",
   "teamId": "J56BFQN5PZ",
-  "version": "0.1.0",
-  "build": "1",
+  "version": "0.2.0",
+  "build": "10",
+  "whatsNew": "这次把重点放在轻松钓到更多鱼：默认开启轻松钓鱼，短等待、自动提竿、点一下持续收鱼，入门钓组也能钓到当前海域的鱼。收鱼后可记录再钓，或放流停留；新发现、个人纪录和本次鱼获带来反馈，减少连续遇到相同鱼种。复用游玩HUD和鱼模型，保留暂停、后台主动继续与独立开发者模式。普通与测试进度分开，更新时无需清档。关闭轻松钓鱼可选张力挑战。3D模型仍含早期样板，模拟器验证不代表真实设备流畅度、触控或儿童体验已验收。仅本人内部测试。",
   "displayName": "海洋小钓手",
   "distribution": "TestFlightInternalOnly",
   "supportEmail": "arthur.wang.wsx@gmail.com",
-  "internalTesterEmails": ["arthur.wang.wsx@gmail.com"]
+  "internalTesterEmails": [
+    "arthur.wang.wsx@gmail.com"
+  ]
 }

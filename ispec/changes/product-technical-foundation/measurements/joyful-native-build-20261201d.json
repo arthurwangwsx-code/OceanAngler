@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "11c0c75d-08bd-4c54-b56c-33ac043b972c",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "8bb27fad027dfc6ce25df78b34c33316cca146f8d2b5506f0de781840fd95674",
+    "category": "compile",
+    "executable": "python3",
+    "startedAt": "2026-12-01T08:18:32.910Z",
+    "finishedAt": "2026-12-01T08:18:46.583Z",
+    "durationMs": 13642.690041,
+    "exitCode": 0,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "args": [
+      "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/native.py"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/native.py"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 0,
+  "startedAt": "2026-12-01T08:18:32.910Z",
+  "finishedAt": "2026-12-01T08:18:46.583Z",
+  "durationMs": 13642.690041
+}

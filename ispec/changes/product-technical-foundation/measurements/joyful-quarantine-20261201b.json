@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "094f8930-0cea-461c-ad24-44c428d7d4ad",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "007ec8e6e69172b5d26bd89864d9d73332a3d2e8b970f7c334a6baab469020ed",
+    "category": "test",
+    "executable": "python3",
+    "startedAt": "2026-12-01T06:31:04.686Z",
+    "finishedAt": "2026-12-01T06:31:04.871Z",
+    "durationMs": 148.659542,
+    "exitCode": 0,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "args": [
+      "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/quarantine-candidate.py"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/quarantine-candidate.py"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 0,
+  "startedAt": "2026-12-01T06:31:04.686Z",
+  "finishedAt": "2026-12-01T06:31:04.871Z",
+  "durationMs": 148.659542
+}

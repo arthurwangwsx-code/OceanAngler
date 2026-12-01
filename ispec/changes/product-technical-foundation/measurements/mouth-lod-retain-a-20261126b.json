@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "4adabb46-054f-4a97-aa32-2247a33ebc4f",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "12dd609be5d1e2ce585f2118d9bbc01449cb36d45cf178abb7cbb241c8d52cc4",
+    "category": "e2e",
+    "executable": "python3",
+    "startedAt": "2026-11-25T18:37:40.066Z",
+    "finishedAt": "2026-11-25T18:37:40.156Z",
+    "durationMs": 52.57391700000005,
+    "exitCode": 0,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "args": [
+      "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/mouth-lod-qa/retain-candidate-a.py"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/mouth-lod-qa/retain-candidate-a.py"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 0,
+  "startedAt": "2026-11-25T18:37:40.066Z",
+  "finishedAt": "2026-11-25T18:37:40.156Z",
+  "durationMs": 52.57391700000005
+}

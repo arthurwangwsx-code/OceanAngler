@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "37f348b3-e02b-4cf1-b74d-4febd192f19e",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "c6462dc8ae941af2a770e337d3be98e8a3d42557b658d5df11aa9f35937054fc",
+    "category": "e2e",
+    "executable": "xcodebuild",
+    "startedAt": "2026-12-01T08:36:40.060Z",
+    "finishedAt": "2026-12-01T08:44:50.161Z",
+    "durationMs": 490061.704708,
+    "exitCode": 0,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "xcodebuild",
+    "args": [
+      "-downloadPlatform",
+      "iOS",
+      "-buildVersion",
+      "27.2",
+      "-architectureVariant",
+      "arm64"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "xcodebuild",
+    "-downloadPlatform",
+    "iOS",
+    "-buildVersion",
+    "27.2",
+    "-architectureVariant",
+    "arm64"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 0,
+  "startedAt": "2026-12-01T08:36:40.060Z",
+  "finishedAt": "2026-12-01T08:44:50.161Z",
+  "durationMs": 490061.704708
+}
