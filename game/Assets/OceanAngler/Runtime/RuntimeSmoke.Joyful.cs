@@ -21,6 +21,10 @@ namespace OceanAngler
         JoyfulResult joyfulResult;
         public IEnumerator RunJoyfulReview(string outputFolder,bool captureFrames,bool quitProcess=false)
         {
+            // Player Start coroutines may run before GameUI.Start/Update builds
+            // the first page. Observe a laid-out page before issuing UI taps.
+            yield return null;yield return null;
+            Canvas.ForceUpdateCanvases();
             folder=Path.GetFullPath(outputFolder);if(Directory.Exists(folder))throw new InvalidOperationException("Fresh joyful output required");Directory.CreateDirectory(folder);
             game=GetComponent<GameController>();began=Time.realtimeSinceStartup;finished=false;journeyMode=true;gearReviewMode=false;journeyQuit=false;completeContent=false;hudSamples.Clear();
             receipt=new Receipt{captureEnabled=captureFrames,requestedRounds=20,scope="Default easy fishing via visible EventSystem taps, actual runtime clock and save commits; no OS touch, child, physical performance or final art qualification"};
