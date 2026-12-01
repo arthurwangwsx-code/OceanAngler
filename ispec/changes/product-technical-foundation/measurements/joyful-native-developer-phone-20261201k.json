@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "f510ff4e-d6c0-4b25-a22c-c3a852ac3325",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "131506330489f262fe4b48337c5c62ec3f0c8e1d055f17ebfada6ed062572438",
+    "category": "e2e",
+    "executable": "python3",
+    "startedAt": "2026-12-01T08:57:04.848Z",
+    "finishedAt": "2026-12-01T08:57:46.751Z",
+    "durationMs": 41870.015625,
+    "exitCode": 0,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "args": [
+      "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/run-developer-native.py",
+      "joyfuldevphone20261201k",
+      "--device",
+      "phone"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/run-developer-native.py",
+    "joyfuldevphone20261201k",
+    "--device",
+    "phone"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 0,
+  "startedAt": "2026-12-01T08:57:04.848Z",
+  "finishedAt": "2026-12-01T08:57:46.751Z",
+  "durationMs": 41870.015625
+}

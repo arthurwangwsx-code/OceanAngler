@@ -21013,6 +21013,501 @@
       "executable": "python3",
       "commandDigest": "f34ef36a580cb02312f2f01b062750cd217fe53b579546ce9e39c9d9356e1721",
       "receiptPath": "measurements/joyful-freeze-audit-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "5d11327d-c650-43ac-8d8a-1fc9c33daea9",
+      "startedAt": "2026-12-01T07:55:56.529Z",
+      "executable": "python3",
+      "commandDigest": "95e32a0c5bcf3fd288a6de4f7a401129488c4f46e6935611b6720b46503cdc5b",
+      "receiptPath": "measurements/joyful-native-prepare-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "452ca92b-0340-4953-9b9a-64bd02075d9e",
+      "startedAt": "2026-12-01T07:56:11.190Z",
+      "executable": "python3",
+      "commandDigest": "2ab370cf8d4416337ac6535d3e992e69f8c59ab6477202badd138c7f1646c428",
+      "receiptPath": "measurements/joyful-native-export-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "6c1e05fa-82fb-44eb-a5b0-aea61af10eca",
+      "startedAt": "2026-12-01T07:57:14.834Z",
+      "executable": "python3",
+      "commandDigest": "8bb27fad027dfc6ce25df78b34c33316cca146f8d2b5506f0de781840fd95674",
+      "receiptPath": "measurements/joyful-native-build-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "4497c0d4-75e7-4568-8492-ada579caf008",
+      "startedAt": "2026-12-01T08:00:37.813Z",
+      "executable": "python3",
+      "commandDigest": "5453748a5fd70764d7be8fe0fbc3f002893949966d33611803cada2b810c2d4b",
+      "receiptPath": "measurements/joyful-native-phone-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "ae379159-00e5-4988-ac4e-ee6838742fa6",
+      "startedAt": "2026-12-01T08:09:14.726Z",
+      "executable": "python3",
+      "commandDigest": "1140755fa22d4ff1f31d53b4c7da69a98bbf7bc350815724b77c03da4ce9e068",
+      "receiptPath": "measurements/joyful-native-phone-20261201b.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "9ca3fb9f-f1d6-4fbf-83df-db6e04688034",
+      "startedAt": "2026-12-01T08:10:44.551Z",
+      "executable": "python3",
+      "commandDigest": "20d4212ca8ca72fc24aff3cf1bc363c2f3886158199e509b3c27656935672dbb",
+      "receiptPath": "measurements/joyful-play-joyful-20261201g.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "c2641355-0002-4e55-aeeb-cdd9ccc5b19a",
+      "startedAt": "2026-12-01T08:14:44.671Z",
+      "executable": "python3",
+      "commandDigest": "c4469fa649293bb0d8f2674b91d011d9959d4551c1edd53dcda8f72d787e42d7",
+      "receiptPath": "measurements/joyful-refreeze-history-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "3e886499-be6b-4d27-b5bd-c0c3f731376a",
+      "startedAt": "2026-12-01T08:16:03.527Z",
+      "executable": "python3",
+      "commandDigest": "c4469fa649293bb0d8f2674b91d011d9959d4551c1edd53dcda8f72d787e42d7",
+      "receiptPath": "measurements/joyful-refreeze-history-20261201b.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "lint",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "989243a0-0b71-4b96-8839-93f37250ba98",
+      "startedAt": "2026-12-01T08:16:14.044Z",
+      "executable": "git",
+      "commandDigest": "d29ec294677fa386dfb5a9b067b7fb4bad93bfd4ddc360865ef72ace8956211f",
+      "receiptPath": "measurements/joyful-refreeze-diff-20261201b.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "6025ab4e-9c94-44ae-9d24-acab3aef5900",
+      "startedAt": "2026-12-01T08:16:18.967Z",
+      "executable": "python3",
+      "commandDigest": "2ab370cf8d4416337ac6535d3e992e69f8c59ab6477202badd138c7f1646c428",
+      "receiptPath": "measurements/joyful-native-export-20261201c.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "f4eb940b-0880-44e2-8ea2-bdb74f3b7ef6",
+      "startedAt": "2026-12-01T08:17:51.691Z",
+      "executable": "python3",
+      "commandDigest": "99b6d1e0450153b7594696cf375313cf0c72c1dfbaa8f0ad45be27c038fa3b65",
+      "receiptPath": "measurements/joyful-native-export-20261201d.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "11c0c75d-08bd-4c54-b56c-33ac043b972c",
+      "startedAt": "2026-12-01T08:18:32.910Z",
+      "executable": "python3",
+      "commandDigest": "8bb27fad027dfc6ce25df78b34c33316cca146f8d2b5506f0de781840fd95674",
+      "receiptPath": "measurements/joyful-native-build-20261201d.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "49ff56d6-c402-417a-9438-7be5cccbe036",
+      "startedAt": "2026-12-01T08:19:06.511Z",
+      "executable": "python3",
+      "commandDigest": "e2aad99d6a481734f0c4af052fa290eb63b6f41dc380e1310f74d18532855df5",
+      "receiptPath": "measurements/joyful-native-phone-20261201d.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "a8196fc4-1146-421a-9a7b-e49ec60f0bd0",
+      "startedAt": "2026-12-01T08:22:32.309Z",
+      "executable": "python3",
+      "commandDigest": "26c8b50a3f1c6bb3293d135296ead271120386767b8e5d4e0b25a10cf65a1b21",
+      "receiptPath": "measurements/joyful-native-phone-20261201e.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "ad44c8bb-322e-4fd7-bf7f-996fcd318c74",
+      "startedAt": "2026-12-01T08:28:50.746Z",
+      "executable": "xcrun",
+      "commandDigest": "350e251f109bd36e6747ab828aade8011e31c1ab132bc811c4cd0984ec439c5a",
+      "receiptPath": "measurements/joyful-native-runtime-cache-20261201f.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "f030f819-5025-42ee-b767-b5fcf90884cb",
+      "startedAt": "2026-12-01T08:32:38.756Z",
+      "executable": "python3",
+      "commandDigest": "544cdaf7f6e4829d510cc6aefafbcf2b002ac3a98adef82d5b00a98cd5b1dcca",
+      "receiptPath": "measurements/joyful-native-phone-20261201g.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "37f348b3-e02b-4cf1-b74d-4febd192f19e",
+      "startedAt": "2026-12-01T08:36:40.060Z",
+      "executable": "xcodebuild",
+      "commandDigest": "c6462dc8ae941af2a770e337d3be98e8a3d42557b658d5df11aa9f35937054fc",
+      "receiptPath": "measurements/joyful-native-runtime-download-20261201h.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "86d3f0d5-f650-4338-ae3b-2400ac338a6b",
+      "startedAt": "2026-12-01T08:44:51.035Z",
+      "executable": "python3",
+      "commandDigest": "6d419c80a422a56adb5daa9334dbaf702f7d6c55755b25839b97a20e6288120f",
+      "receiptPath": "measurements/joyful-native-runtime-devices-20261201h.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "2fa9d16b-8afd-4a12-8eff-d972f59503d3",
+      "startedAt": "2026-12-01T08:46:23.223Z",
+      "executable": "xcrun",
+      "commandDigest": "bcaa2ba2d98fb2c1904252f130f144af72e07b5e38b2e801bd4ce34fac3c102c",
+      "receiptPath": "measurements/joyful-native-runtime-scan-20261201i.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "f306b6ff-a0c8-448c-b89b-e0461fe871ca",
+      "startedAt": "2026-12-01T08:46:24.131Z",
+      "executable": "python3",
+      "commandDigest": "6d419c80a422a56adb5daa9334dbaf702f7d6c55755b25839b97a20e6288120f",
+      "receiptPath": "measurements/joyful-native-runtime-devices-20261201i.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "1671a817-cfca-4c23-ba89-480b157e1d95",
+      "startedAt": "2026-12-01T08:47:48.964Z",
+      "executable": "python3",
+      "commandDigest": "6d419c80a422a56adb5daa9334dbaf702f7d6c55755b25839b97a20e6288120f",
+      "receiptPath": "measurements/joyful-native-runtime-devices-20261201j.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "696cbae3-ad54-4127-8511-c6aef03a8c18",
+      "startedAt": "2026-12-01T08:50:55.521Z",
+      "executable": "python3",
+      "commandDigest": "b611f3d439bf51cbe4b2e9a49c435ecdd4e2d4cb9bbbdf2e71ebba855d6276c9",
+      "receiptPath": "measurements/joyful-native-isolated-devices-20261201l.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "c57614e0-4717-4da0-81d4-856ca865e963",
+      "startedAt": "2026-12-01T08:53:25.036Z",
+      "executable": "python3",
+      "commandDigest": "b49887f964580a40d98024fae64af0db6b7ee009bb0d915ead413c4deed0b64c",
+      "receiptPath": "measurements/joyful-native-phone-20261201k.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "f510ff4e-d6c0-4b25-a22c-c3a852ac3325",
+      "startedAt": "2026-12-01T08:57:04.848Z",
+      "executable": "python3",
+      "commandDigest": "131506330489f262fe4b48337c5c62ec3f0c8e1d055f17ebfada6ed062572438",
+      "receiptPath": "measurements/joyful-native-developer-phone-20261201k.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "f9e9beea-5acf-4ad3-b5e2-7efd1884ffc1",
+      "startedAt": "2026-12-01T08:58:36.933Z",
+      "executable": "python3",
+      "commandDigest": "986288c95eb53b26805ca888043efe8c94c025b574779eb39edb97a6e90aab2c",
+      "receiptPath": "measurements/joyful-native-tablet-20261201k.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "c8b1e3fe-27c9-4c54-9849-3507dffd2b37",
+      "startedAt": "2026-12-01T09:02:28.917Z",
+      "executable": "python3",
+      "commandDigest": "fa5b1e4d1c14655f95eae6d87abe2d1be45bb89c635e940ef19a9bd4fd992194",
+      "receiptPath": "measurements/joyful-native-developer-tablet-20261201k.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "8832e84e-bef1-4213-a2e8-906113537049",
+      "startedAt": "2026-12-01T09:05:06.371Z",
+      "executable": "python3",
+      "commandDigest": "05b2257c5729ee704ad9e7878503c0c38d93987e68ece1c9b99946e207d1804e",
+      "receiptPath": "measurements/joyful-release-native-review-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "7be00eb6-742b-4c59-8130-03e97b3970b9",
+      "startedAt": "2026-12-01T09:05:06.832Z",
+      "executable": "python3",
+      "commandDigest": "412e16f95e474b6c25c96d4d682f285c66ece6fd98bfb3159ffcd48755359e42",
+      "receiptPath": "measurements/joyful-release-signing-preflight-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "c80e81c0-7d2c-450d-af82-956e70381c0a",
+      "startedAt": "2026-12-01T09:05:15.783Z",
+      "executable": "python3",
+      "commandDigest": "43a7c48d9d29c3e2137317a3d13f0835da3140fd18d9b8d2f1537412fde79f12",
+      "receiptPath": "measurements/joyful-release-signing-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "5df93ab0-f4cb-4908-ac97-a2fc39a8f805",
+      "startedAt": "2026-12-01T09:05:24.385Z",
+      "executable": "python3",
+      "commandDigest": "f20a9de5e554ac29079388bfa9e4fca6e8dd192e621943015e023b5721341485",
+      "receiptPath": "measurements/joyful-release-preflight-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "dfd7046e-5d26-4743-bb51-8d64bdc5a537",
+      "startedAt": "2026-12-01T09:05:31.937Z",
+      "executable": "python3",
+      "commandDigest": "4e24d2419696a9a0b34b6d4a198b767099a4ef6f316f30e95b2dbdcca4a32508",
+      "receiptPath": "measurements/joyful-release-native-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "8a768478-ef65-4c64-8db9-24cec82c46b3",
+      "startedAt": "2026-12-01T09:06:15.335Z",
+      "executable": "python3",
+      "commandDigest": "14b970cabe7d4a1e6e65e1a545482bb57561e2ca0a28d063cd8298f0bd0b3956",
+      "receiptPath": "measurements/joyful-release-archive-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "11e7c16a-6784-4233-b746-6d46e30afbc2",
+      "startedAt": "2026-12-01T09:09:19.348Z",
+      "executable": "python3",
+      "commandDigest": "99dbdff7459e31371ef13b4ddc5eb80fad9be09c231ac1999b8b30243acc23af",
+      "receiptPath": "measurements/joyful-release-export-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "5e1d2a07-eb9b-4858-84b1-f0704d05b554",
+      "startedAt": "2026-12-01T09:09:39.287Z",
+      "executable": "python3",
+      "commandDigest": "21ec6db3917177792d89cd8e8f0224c9d8c30375685e67de7b024999933e42ec",
+      "receiptPath": "measurements/joyful-release-ipa-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "c7d825f1-d2b8-4cfc-8ab1-5db12827b2f7",
+      "startedAt": "2026-12-01T09:09:40.226Z",
+      "executable": "python3",
+      "commandDigest": "346560dd60ea1b2fc8d14ae874a2ce958c581545f2a193c3015183e4c4b69b3e",
+      "receiptPath": "measurements/joyful-release-upload-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "31cb8ff7-7cf2-4cf9-b86e-75fd00140cbe",
+      "startedAt": "2026-12-01T09:11:34.975Z",
+      "executable": "python3",
+      "commandDigest": "4196887b45aa3e7fa0a35dc73603eef48a50d7e451b17d8e1260d19f44afb9b3",
+      "receiptPath": "measurements/joyful-release-processing-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "261f9633-d821-40eb-af84-c0f35b5dba29",
+      "startedAt": "2026-12-01T09:13:46.994Z",
+      "executable": "python3",
+      "commandDigest": "23586ffa6f23b0850426445618de6c7d6265d1f6f731bec8f26b2ea6e4b2b51b",
+      "receiptPath": "measurements/joyful-release-self-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "798a3f8a-e4c2-42db-9c01-8b02892e2b4b",
+      "startedAt": "2026-12-01T09:14:10.294Z",
+      "executable": "python3",
+      "commandDigest": "1afed0c65fb180b04e4a9e71e8e759b42323fb823272f1151dbd342b551a28e1",
+      "receiptPath": "measurements/joyful-release-notes-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "38659e10-5088-4bb5-8906-091f9fbde067",
+      "startedAt": "2026-12-01T09:14:23.600Z",
+      "executable": "python3",
+      "commandDigest": "60c21298b89ed2f94ea69254cbade07ea9714c9e5efe7a953d9cc09f04d29f4a",
+      "receiptPath": "measurements/joyful-release-verify-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "c1b061f1-a5ae-40ab-b9ac-d5d477286478",
+      "startedAt": "2026-12-01T09:21:06.502Z",
+      "executable": "python3",
+      "commandDigest": "9d8892b4bbb658af8c6076cce5b8d6f63e34a25e7fcac677e2c0841662d88445",
+      "receiptPath": "measurements/joyful-native-legacy-developer-phone-20261201legacydev.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "ac692626-7575-416e-be62-e4fb47b6601b",
+      "startedAt": "2026-12-01T09:21:47.328Z",
+      "executable": "python3",
+      "commandDigest": "5a2f78cfb7bb95c4d46b62b9f2f7700a885e0f30962cfab7dd8363321d6fe4ce",
+      "receiptPath": "measurements/joyful-native-legacy-developer-tablet-20261201legacydev.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "721c7093-7478-41b2-ae30-97729bf71417",
+      "startedAt": "2026-12-01T09:26:08.469Z",
+      "executable": "python3",
+      "commandDigest": "3f416c9e3cac76156eafdc1c131b114b9636f10b6984d36f4b485eb5c564f209",
+      "receiptPath": "measurements/joyful-final-retention-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "02691d34-fa20-41a9-adb7-0598378ecff3",
+      "startedAt": "2026-12-01T09:26:21.612Z",
+      "executable": "python3",
+      "commandDigest": "799a0d994b3111aa31e077cdb68651b968720a0a68eb3c3a17224e30b9c04c34",
+      "receiptPath": "measurements/joyful-final-static-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "a714d973-3c2a-45cd-855f-4b91e53120be",
+      "startedAt": "2026-12-01T09:26:24.627Z",
+      "executable": "python3",
+      "commandDigest": "50ee3b38a638cc1b9e81cfd43eba3c2ec1e6c1817e61186d71c2d526b3413cf8",
+      "receiptPath": "measurements/joyful-final-audit-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "lint",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "f23ed213-8625-48b6-9e7b-79f3d9adddc0",
+      "startedAt": "2026-12-01T09:33:36.763Z",
+      "executable": "git",
+      "commandDigest": "649f53e7041a0b5c99ff047535ad9586b7fba05cfe2a0f1e912953eca74dd065",
+      "receiptPath": "measurements/joyful-final-git-diff-20261201a.json"
     }
   ],
   "runMeasurements": [
@@ -54337,6 +54832,861 @@
       "receipt": {
         "path": "measurements/joyful-freeze-audit-20261201a.json",
         "sha256": "d62f5ae49f6c63af1e90151106370198df7f6b7fb2b1516a3af37e878ec94a6c"
+      }
+    },
+    {
+      "id": "5d11327d-c650-43ac-8d8a-1fc9c33daea9",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "95e32a0c5bcf3fd288a6de4f7a401129488c4f46e6935611b6720b46503cdc5b",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T07:55:56.529Z",
+      "finishedAt": "2026-12-01T07:56:10.484Z",
+      "durationMs": 13921.701625,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-prepare-20261201a.json",
+        "sha256": "3ef1b01c392da65647eccbbf35a05a20dd65bd2e47346a1599d17b5f4efea2e1"
+      }
+    },
+    {
+      "id": "452ca92b-0340-4953-9b9a-64bd02075d9e",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "2ab370cf8d4416337ac6535d3e992e69f8c59ab6477202badd138c7f1646c428",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-12-01T07:56:11.190Z",
+      "finishedAt": "2026-12-01T07:57:14.195Z",
+      "durationMs": 62967.263958999996,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-export-20261201a.json",
+        "sha256": "32abe364afa05bcdd5ce13637746f1f509716626218a53685c0cb4ff28de2f70"
+      }
+    },
+    {
+      "id": "6c1e05fa-82fb-44eb-a5b0-aea61af10eca",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "8bb27fad027dfc6ce25df78b34c33316cca146f8d2b5506f0de781840fd95674",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-12-01T07:57:14.834Z",
+      "finishedAt": "2026-12-01T07:59:36.202Z",
+      "durationMs": 141326.12525,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-build-20261201a.json",
+        "sha256": "f07a2c9430507fef6a3717225ddf52bf66cb76f314689471ea7d67b5229cffe4"
+      }
+    },
+    {
+      "id": "4497c0d4-75e7-4568-8492-ada579caf008",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "5453748a5fd70764d7be8fe0fbc3f002893949966d33611803cada2b810c2d4b",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:00:37.813Z",
+      "finishedAt": "2026-12-01T08:02:49.443Z",
+      "durationMs": 131579.37175,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-phone-20261201a.json",
+        "sha256": "ccd4c4e6fcb5b538563a0534c10e2d553eed322abf5cd208eb2807dbd6bcd3b6"
+      }
+    },
+    {
+      "id": "ae379159-00e5-4988-ac4e-ee6838742fa6",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "1140755fa22d4ff1f31d53b4c7da69a98bbf7bc350815724b77c03da4ce9e068",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:09:14.726Z",
+      "finishedAt": "2026-12-01T08:09:27.302Z",
+      "durationMs": 12538.465167,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-phone-20261201b.json",
+        "sha256": "b51031285f9d77cca88cdf761f9cc94379a0655785e221d384c0a27ab9bb6c64"
+      }
+    },
+    {
+      "id": "9ca3fb9f-f1d6-4fbf-83df-db6e04688034",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "20d4212ca8ca72fc24aff3cf1bc363c2f3886158199e509b3c27656935672dbb",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:10:44.551Z",
+      "finishedAt": "2026-12-01T08:14:08.124Z",
+      "durationMs": 203534.947792,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-play-joyful-20261201g.json",
+        "sha256": "efd2b4a2a48c8a8e86b472839cd638bb73fa0d37134c33a009cedddd3ecda301"
+      }
+    },
+    {
+      "id": "c2641355-0002-4e55-aeeb-cdd9ccc5b19a",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "c4469fa649293bb0d8f2674b91d011d9959d4551c1edd53dcda8f72d787e42d7",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:14:44.671Z",
+      "finishedAt": "2026-12-01T08:14:47.618Z",
+      "durationMs": 2897.0275,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-refreeze-history-20261201a.json",
+        "sha256": "f18060641f6170c119268d93c47b75809bd7455d92c0a485ef967eb04d23716a"
+      }
+    },
+    {
+      "id": "3e886499-be6b-4d27-b5bd-c0c3f731376a",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "c4469fa649293bb0d8f2674b91d011d9959d4551c1edd53dcda8f72d787e42d7",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:16:03.527Z",
+      "finishedAt": "2026-12-01T08:16:13.440Z",
+      "durationMs": 9823.0625,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-refreeze-history-20261201b.json",
+        "sha256": "dddaf2e41dba04969dd926af2bb08a21c76e0ba72256adc724049b46a13771f7"
+      }
+    },
+    {
+      "id": "989243a0-0b71-4b96-8839-93f37250ba98",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "d29ec294677fa386dfb5a9b067b7fb4bad93bfd4ddc360865ef72ace8956211f",
+      "category": "lint",
+      "executable": "git",
+      "startedAt": "2026-12-01T08:16:14.044Z",
+      "finishedAt": "2026-12-01T08:16:14.264Z",
+      "durationMs": 183.7979170000001,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-refreeze-diff-20261201b.json",
+        "sha256": "fe2f209216a9fd2474c4b7ead7cceb2025c176a9f9ba5dc96ad7fc6ea7540659"
+      }
+    },
+    {
+      "id": "6025ab4e-9c94-44ae-9d24-acab3aef5900",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "2ab370cf8d4416337ac6535d3e992e69f8c59ab6477202badd138c7f1646c428",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:16:18.967Z",
+      "finishedAt": "2026-12-01T08:16:22.417Z",
+      "durationMs": 3418.060792,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-export-20261201c.json",
+        "sha256": "05c546f26baa27895d5876bfbbb38ff3b864ec1b3212da71df1f688f10c49f55"
+      }
+    },
+    {
+      "id": "f4eb940b-0880-44e2-8ea2-bdb74f3b7ef6",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "99b6d1e0450153b7594696cf375313cf0c72c1dfbaa8f0ad45be27c038fa3b65",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:17:51.691Z",
+      "finishedAt": "2026-12-01T08:18:32.220Z",
+      "durationMs": 40493.351958,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-export-20261201d.json",
+        "sha256": "24c986408699da9608fa9769aca2fdf6b8848743bac767d0918ef8c11ea67ad8"
+      }
+    },
+    {
+      "id": "11c0c75d-08bd-4c54-b56c-33ac043b972c",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "8bb27fad027dfc6ce25df78b34c33316cca146f8d2b5506f0de781840fd95674",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:18:32.910Z",
+      "finishedAt": "2026-12-01T08:18:46.583Z",
+      "durationMs": 13642.690041,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-build-20261201d.json",
+        "sha256": "0ef2a1ebd346bf182260e72f0dbbf669f7954bc779b918e1353ca033ee3509d4"
+      }
+    },
+    {
+      "id": "49ff56d6-c402-417a-9438-7be5cccbe036",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "e2aad99d6a481734f0c4af052fa290eb63b6f41dc380e1310f74d18532855df5",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:19:06.511Z",
+      "finishedAt": "2026-12-01T08:21:24.778Z",
+      "durationMs": 138202.221709,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-phone-20261201d.json",
+        "sha256": "213236728a0d8914f0b00e3aae055ce6db51a9bbc2407fb7411f6560b43edb62"
+      }
+    },
+    {
+      "id": "a8196fc4-1146-421a-9a7b-e49ec60f0bd0",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "26c8b50a3f1c6bb3293d135296ead271120386767b8e5d4e0b25a10cf65a1b21",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:22:32.309Z",
+      "finishedAt": "2026-12-01T08:27:36.063Z",
+      "durationMs": 303680.462625,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-phone-20261201e.json",
+        "sha256": "c643c5c6df9e47f9e283159f41e85ed18f9688846f3c26f420dc8f09da9551dc"
+      }
+    },
+    {
+      "id": "ad44c8bb-322e-4fd7-bf7f-996fcd318c74",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "350e251f109bd36e6747ab828aade8011e31c1ab132bc811c4cd0984ec439c5a",
+      "category": "e2e",
+      "executable": "xcrun",
+      "startedAt": "2026-12-01T08:28:50.746Z",
+      "finishedAt": "2026-12-01T08:30:22.948Z",
+      "durationMs": 92146.41991699999,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-runtime-cache-20261201f.json",
+        "sha256": "9af93724dd119f5d95b89ff2d636b39c1afd3a41991c12095230908dc4d37134"
+      }
+    },
+    {
+      "id": "f030f819-5025-42ee-b767-b5fcf90884cb",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "544cdaf7f6e4829d510cc6aefafbcf2b002ac3a98adef82d5b00a98cd5b1dcca",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:32:38.756Z",
+      "finishedAt": "2026-12-01T08:35:33.604Z",
+      "durationMs": 174800.25175,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-phone-20261201g.json",
+        "sha256": "870323f118de0e5b902d12128381b6a4226e905aa06f870dcc54b38020e45612"
+      }
+    },
+    {
+      "id": "37f348b3-e02b-4cf1-b74d-4febd192f19e",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "c6462dc8ae941af2a770e337d3be98e8a3d42557b658d5df11aa9f35937054fc",
+      "category": "e2e",
+      "executable": "xcodebuild",
+      "startedAt": "2026-12-01T08:36:40.060Z",
+      "finishedAt": "2026-12-01T08:44:50.161Z",
+      "durationMs": 490061.704708,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-runtime-download-20261201h.json",
+        "sha256": "12ceacad7dd3958d497638af07eecad100118055168564b4b0e2efd0db05a781"
+      }
+    },
+    {
+      "id": "86d3f0d5-f650-4338-ae3b-2400ac338a6b",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "6d419c80a422a56adb5daa9334dbaf702f7d6c55755b25839b97a20e6288120f",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:44:51.035Z",
+      "finishedAt": "2026-12-01T08:44:51.764Z",
+      "durationMs": 704.2025000000001,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-runtime-devices-20261201h.json",
+        "sha256": "e33e14307af5b7fdca80e5a726f9d3917a9be5bdac1ccb4f0e0c2eaa144ae91a"
+      }
+    },
+    {
+      "id": "2fa9d16b-8afd-4a12-8eff-d972f59503d3",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "bcaa2ba2d98fb2c1904252f130f144af72e07b5e38b2e801bd4ce34fac3c102c",
+      "category": "e2e",
+      "executable": "xcrun",
+      "startedAt": "2026-12-01T08:46:23.223Z",
+      "finishedAt": "2026-12-01T08:46:23.666Z",
+      "durationMs": 399.4212079999999,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-runtime-scan-20261201i.json",
+        "sha256": "f6dff3d23f0050312a390d39d2844be62522757a5012ced40ad5aaae7324a5fd"
+      }
+    },
+    {
+      "id": "f306b6ff-a0c8-448c-b89b-e0461fe871ca",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "6d419c80a422a56adb5daa9334dbaf702f7d6c55755b25839b97a20e6288120f",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:46:24.131Z",
+      "finishedAt": "2026-12-01T08:46:24.619Z",
+      "durationMs": 445.42925,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-runtime-devices-20261201i.json",
+        "sha256": "dbb91a7d1080c92c3511b5336456da23c82a4fb51c2888f65e90606c4675254a"
+      }
+    },
+    {
+      "id": "1671a817-cfca-4c23-ba89-480b157e1d95",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "6d419c80a422a56adb5daa9334dbaf702f7d6c55755b25839b97a20e6288120f",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:47:48.964Z",
+      "finishedAt": "2026-12-01T08:47:49.761Z",
+      "durationMs": 759.5064169999999,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-runtime-devices-20261201j.json",
+        "sha256": "2d267fc6ffdb3c7756e023e61dafce90f3d1a4e1856d5288dfe0d01e62e17c9b"
+      }
+    },
+    {
+      "id": "696cbae3-ad54-4127-8511-c6aef03a8c18",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "b611f3d439bf51cbe4b2e9a49c435ecdd4e2d4cb9bbbdf2e71ebba855d6276c9",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:50:55.521Z",
+      "finishedAt": "2026-12-01T08:50:56.232Z",
+      "durationMs": 660.4457499999999,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-isolated-devices-20261201l.json",
+        "sha256": "b0c32867df126bb4a717f96f1a3ed241ddc9e57a5224be8ba0e776918c9ff6bd"
+      }
+    },
+    {
+      "id": "c57614e0-4717-4da0-81d4-856ca865e963",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "b49887f964580a40d98024fae64af0db6b7ee009bb0d915ead413c4deed0b64c",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:53:25.036Z",
+      "finishedAt": "2026-12-01T08:57:04.392Z",
+      "durationMs": 219282.792625,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-phone-20261201k.json",
+        "sha256": "24791dee4705433d1724c54c4eb31658908580eaad197f6778bc672676182c76"
+      }
+    },
+    {
+      "id": "f510ff4e-d6c0-4b25-a22c-c3a852ac3325",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "131506330489f262fe4b48337c5c62ec3f0c8e1d055f17ebfada6ed062572438",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:57:04.848Z",
+      "finishedAt": "2026-12-01T08:57:46.751Z",
+      "durationMs": 41870.015625,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-developer-phone-20261201k.json",
+        "sha256": "8337c81bb58473f0f50af988858d20d4c1723d72c41842d1179f703bdef5e2a2"
+      }
+    },
+    {
+      "id": "f9e9beea-5acf-4ad3-b5e2-7efd1884ffc1",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "986288c95eb53b26805ca888043efe8c94c025b574779eb39edb97a6e90aab2c",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T08:58:36.933Z",
+      "finishedAt": "2026-12-01T09:02:28.313Z",
+      "durationMs": 231194.323167,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-tablet-20261201k.json",
+        "sha256": "5b1f848819f42f53c05c44f282da0f9e564fe6149fb535b6ba2525f4a64231d0"
+      }
+    },
+    {
+      "id": "c8b1e3fe-27c9-4c54-9849-3507dffd2b37",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "fa5b1e4d1c14655f95eae6d87abe2d1be45bb89c635e940ef19a9bd4fd992194",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:02:28.917Z",
+      "finishedAt": "2026-12-01T09:03:09.009Z",
+      "durationMs": 40065.502333000004,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-developer-tablet-20261201k.json",
+        "sha256": "da5822acfae81a3d8f48b03bb0526a972711cc15247abd3025490f6f053530fd"
+      }
+    },
+    {
+      "id": "8832e84e-bef1-4213-a2e8-906113537049",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "05b2257c5729ee704ad9e7878503c0c38d93987e68ece1c9b99946e207d1804e",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:05:06.371Z",
+      "finishedAt": "2026-12-01T09:05:06.448Z",
+      "durationMs": 39.34154099999989,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-release-native-review-20261201a.json",
+        "sha256": "63a5e14db262c3a350b91248d565aa65e64007dbfbfd0205519338f4d4080e94"
+      }
+    },
+    {
+      "id": "7be00eb6-742b-4c59-8130-03e97b3970b9",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "412e16f95e474b6c25c96d4d682f285c66ece6fd98bfb3159ffcd48755359e42",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:05:06.832Z",
+      "finishedAt": "2026-12-01T09:05:15.405Z",
+      "durationMs": 8547.95225,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-release-signing-preflight-20261201a.json",
+        "sha256": "96e323be8cb50a484ab5cb32efea49f486018e4e465938fa624ab527aa65ee17"
+      }
+    },
+    {
+      "id": "c80e81c0-7d2c-450d-af82-956e70381c0a",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "43a7c48d9d29c3e2137317a3d13f0835da3140fd18d9b8d2f1537412fde79f12",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:05:15.783Z",
+      "finishedAt": "2026-12-01T09:05:24.009Z",
+      "durationMs": 8201.13025,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-release-signing-20261201a.json",
+        "sha256": "74e900a076d8a16a4bda90e7a2272009cb850b52fd3217c8aab9eabe1dc9a4ba"
+      }
+    },
+    {
+      "id": "5df93ab0-f4cb-4908-ac97-a2fc39a8f805",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "f20a9de5e554ac29079388bfa9e4fca6e8dd192e621943015e023b5721341485",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:05:24.385Z",
+      "finishedAt": "2026-12-01T09:05:31.545Z",
+      "durationMs": 7135.362208,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-release-preflight-20261201a.json",
+        "sha256": "49776fa53195bbc1a5e3773f96575c64b87bc15d4a4358235b5b93baad17d0aa"
+      }
+    },
+    {
+      "id": "dfd7046e-5d26-4743-bb51-8d64bdc5a537",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "4e24d2419696a9a0b34b6d4a198b767099a4ef6f316f30e95b2dbdcca4a32508",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:05:31.937Z",
+      "finishedAt": "2026-12-01T09:06:14.656Z",
+      "durationMs": 42687.910124999995,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-release-native-20261201a.json",
+        "sha256": "4a3615ad786b57d772bd79384223468e5c678df8bc0744fbe4f3850a2da96afe"
+      }
+    },
+    {
+      "id": "8a768478-ef65-4c64-8db9-24cec82c46b3",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "14b970cabe7d4a1e6e65e1a545482bb57561e2ca0a28d063cd8298f0bd0b3956",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:06:15.335Z",
+      "finishedAt": "2026-12-01T09:09:18.723Z",
+      "durationMs": 183331.534334,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-release-archive-20261201a.json",
+        "sha256": "525d122f410c28572834838fb8df0e9e264ea5ad20e1af9bf71eb5b7fcdb42f1"
+      }
+    },
+    {
+      "id": "11e7c16a-6784-4233-b746-6d46e30afbc2",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "99dbdff7459e31371ef13b4ddc5eb80fad9be09c231ac1999b8b30243acc23af",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:09:19.348Z",
+      "finishedAt": "2026-12-01T09:09:38.677Z",
+      "durationMs": 19304.31125,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-release-export-20261201a.json",
+        "sha256": "b43b91eb1fa8fec1276812503314e083832908c7ca15fed731f0d161494bdfbf"
+      }
+    },
+    {
+      "id": "5e1d2a07-eb9b-4858-84b1-f0704d05b554",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "21ec6db3917177792d89cd8e8f0224c9d8c30375685e67de7b024999933e42ec",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:09:39.287Z",
+      "finishedAt": "2026-12-01T09:09:39.850Z",
+      "durationMs": 531.1240419999999,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-release-ipa-20261201a.json",
+        "sha256": "be1a9a5d65d095c8112add82e484791ae760e192f417d3e2b6892c377a0b6881"
+      }
+    },
+    {
+      "id": "c7d825f1-d2b8-4cfc-8ab1-5db12827b2f7",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "346560dd60ea1b2fc8d14ae874a2ce958c581545f2a193c3015183e4c4b69b3e",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:09:40.226Z",
+      "finishedAt": "2026-12-01T09:11:34.485Z",
+      "durationMs": 114230.6615,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-release-upload-20261201a.json",
+        "sha256": "d0a6f50bf3d83fb8f196705733f66cd5c5590a54fc8defbc78358d8aa68e2856"
+      }
+    },
+    {
+      "id": "31cb8ff7-7cf2-4cf9-b86e-75fd00140cbe",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "4196887b45aa3e7fa0a35dc73603eef48a50d7e451b17d8e1260d19f44afb9b3",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:11:34.975Z",
+      "finishedAt": "2026-12-01T09:13:46.564Z",
+      "durationMs": 131558.46474999998,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-release-processing-20261201a.json",
+        "sha256": "1656ac32e8b35919933d884e6c6f632aaf59711ab93e9e7deae8756e10eaa40a"
+      }
+    },
+    {
+      "id": "261f9633-d821-40eb-af84-c0f35b5dba29",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "23586ffa6f23b0850426445618de6c7d6265d1f6f731bec8f26b2ea6e4b2b51b",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:13:46.994Z",
+      "finishedAt": "2026-12-01T09:14:09.705Z",
+      "durationMs": 22676.714334,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-release-self-20261201a.json",
+        "sha256": "a8dc5fb95946930341898eb21127627b350619e0417b6965ad9ae5e979e250b9"
+      }
+    },
+    {
+      "id": "798a3f8a-e4c2-42db-9c01-8b02892e2b4b",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "1afed0c65fb180b04e4a9e71e8e759b42323fb823272f1151dbd342b551a28e1",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:14:10.294Z",
+      "finishedAt": "2026-12-01T09:14:22.686Z",
+      "durationMs": 12366.0695,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-release-notes-20261201a.json",
+        "sha256": "31126db844b44f4d811b9cd747e2231728975c260571904ba25fab75a3a78e7b"
+      }
+    },
+    {
+      "id": "38659e10-5088-4bb5-8906-091f9fbde067",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "60c21298b89ed2f94ea69254cbade07ea9714c9e5efe7a953d9cc09f04d29f4a",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:14:23.600Z",
+      "finishedAt": "2026-12-01T09:14:51.402Z",
+      "durationMs": 27769.231792000002,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-release-verify-20261201a.json",
+        "sha256": "ba7e2e42450dd49c4c26a390e7850ee447516f99e073f9365c5941172e557d34"
+      }
+    },
+    {
+      "id": "c1b061f1-a5ae-40ab-b9ac-d5d477286478",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "9d8892b4bbb658af8c6076cce5b8d6f63e34a25e7fcac677e2c0841662d88445",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:21:06.502Z",
+      "finishedAt": "2026-12-01T09:21:31.343Z",
+      "durationMs": 24800.92075,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-legacy-developer-phone-20261201legacydev.json",
+        "sha256": "c36465d97b1dd37fc274c74876d0458c145bf957b436392d9c5e54f61b0b8747"
+      }
+    },
+    {
+      "id": "ac692626-7575-416e-be62-e4fb47b6601b",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "5a2f78cfb7bb95c4d46b62b9f2f7700a885e0f30962cfab7dd8363321d6fe4ce",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:21:47.328Z",
+      "finishedAt": "2026-12-01T09:22:11.623Z",
+      "durationMs": 24251.610667,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-native-legacy-developer-tablet-20261201legacydev.json",
+        "sha256": "43790a72f74b613364886b96051302cbf0a2c1b274264ee9df2fd77642d99faf"
+      }
+    },
+    {
+      "id": "721c7093-7478-41b2-ae30-97729bf71417",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "3f416c9e3cac76156eafdc1c131b114b9636f10b6984d36f4b485eb5c564f209",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:26:08.469Z",
+      "finishedAt": "2026-12-01T09:26:20.859Z",
+      "durationMs": 12351.429708,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-final-retention-20261201a.json",
+        "sha256": "c23fe028611b52c60407cdd20492ef10f651258dd0dd66ac31199a5086cc1368"
+      }
+    },
+    {
+      "id": "02691d34-fa20-41a9-adb7-0598378ecff3",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "799a0d994b3111aa31e077cdb68651b968720a0a68eb3c3a17224e30b9c04c34",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:26:21.612Z",
+      "finishedAt": "2026-12-01T09:26:24.241Z",
+      "durationMs": 2602.7223750000003,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-final-static-20261201a.json",
+        "sha256": "52b7596acb3e80b4925db91b43e7db62fadaa51631a853754be8cd280caf8ab8"
+      }
+    },
+    {
+      "id": "a714d973-3c2a-45cd-855f-4b91e53120be",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "50ee3b38a638cc1b9e81cfd43eba3c2ec1e6c1817e61186d71c2d526b3413cf8",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-12-01T09:26:24.627Z",
+      "finishedAt": "2026-12-01T09:26:25.465Z",
+      "durationMs": 813.444166,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-final-audit-20261201a.json",
+        "sha256": "9b0cc3fc3792a5e2a3d7db098068beef218428c715b9b271ec61ef6f35374f60"
+      }
+    },
+    {
+      "id": "f23ed213-8625-48b6-9e7b-79f3d9adddc0",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "649f53e7041a0b5c99ff047535ad9586b7fba05cfe2a0f1e912953eca74dd065",
+      "category": "lint",
+      "executable": "git",
+      "startedAt": "2026-12-01T09:33:36.763Z",
+      "finishedAt": "2026-12-01T09:33:36.858Z",
+      "durationMs": 51.277917,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-final-git-diff-20261201a.json",
+        "sha256": "bd90339dae65480e1c710b1272fb78c3822a5568cc8e288ec6fdec74b64370b0"
       }
     }
   ]

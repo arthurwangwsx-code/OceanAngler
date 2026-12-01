@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "ae379159-00e5-4988-ac4e-ee6838742fa6",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "1140755fa22d4ff1f31d53b4c7da69a98bbf7bc350815724b77c03da4ce9e068",
+    "category": "e2e",
+    "executable": "python3",
+    "startedAt": "2026-12-01T08:09:14.726Z",
+    "finishedAt": "2026-12-01T08:09:27.302Z",
+    "durationMs": 12538.465167,
+    "exitCode": 1,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "args": [
+      "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/run-joyful-native.py",
+      "--device",
+      "phone",
+      "--label",
+      "joyfulphone20261201b"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/run-joyful-native.py",
+    "--device",
+    "phone",
+    "--label",
+    "joyfulphone20261201b"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 1,
+  "startedAt": "2026-12-01T08:09:14.726Z",
+  "finishedAt": "2026-12-01T08:09:27.302Z",
+  "durationMs": 12538.465167
+}

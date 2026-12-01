@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "989243a0-0b71-4b96-8839-93f37250ba98",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "d29ec294677fa386dfb5a9b067b7fb4bad93bfd4ddc360865ef72ace8956211f",
+    "category": "lint",
+    "executable": "git",
+    "startedAt": "2026-12-01T08:16:14.044Z",
+    "finishedAt": "2026-12-01T08:16:14.264Z",
+    "durationMs": 183.7979170000001,
+    "exitCode": 0,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "git",
+    "args": [
+      "diff",
+      "--check"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "git",
+    "diff",
+    "--check"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 0,
+  "startedAt": "2026-12-01T08:16:14.044Z",
+  "finishedAt": "2026-12-01T08:16:14.264Z",
+  "durationMs": 183.7979170000001
+}

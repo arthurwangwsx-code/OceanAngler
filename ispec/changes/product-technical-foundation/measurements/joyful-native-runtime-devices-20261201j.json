@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "1671a817-cfca-4c23-ba89-480b157e1d95",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "6d419c80a422a56adb5daa9334dbaf702f7d6c55755b25839b97a20e6288120f",
+    "category": "e2e",
+    "executable": "python3",
+    "startedAt": "2026-12-01T08:47:48.964Z",
+    "finishedAt": "2026-12-01T08:47:49.761Z",
+    "durationMs": 759.5064169999999,
+    "exitCode": 1,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "args": [
+      "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/prepare-runtime-272.py"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/prepare-runtime-272.py"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 1,
+  "startedAt": "2026-12-01T08:47:48.964Z",
+  "finishedAt": "2026-12-01T08:47:49.761Z",
+  "durationMs": 759.5064169999999
+}

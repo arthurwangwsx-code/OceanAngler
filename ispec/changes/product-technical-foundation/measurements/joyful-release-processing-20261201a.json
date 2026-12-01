@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "31cb8ff7-7cf2-4cf9-b86e-75fd00140cbe",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "4196887b45aa3e7fa0a35dc73603eef48a50d7e451b17d8e1260d19f44afb9b3",
+    "category": "e2e",
+    "executable": "python3",
+    "startedAt": "2026-12-01T09:11:34.975Z",
+    "finishedAt": "2026-12-01T09:13:46.564Z",
+    "durationMs": 131558.46474999998,
+    "exitCode": 0,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "args": [
+      "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/poll-10.py"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/joyful-qa/poll-10.py"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 0,
+  "startedAt": "2026-12-01T09:11:34.975Z",
+  "finishedAt": "2026-12-01T09:13:46.564Z",
+  "durationMs": 131558.46474999998
+}
