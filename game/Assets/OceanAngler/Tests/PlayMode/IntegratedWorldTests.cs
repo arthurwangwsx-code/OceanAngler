@@ -94,7 +94,9 @@ namespace OceanAngler.Tests
             yield return Click("记录并放流");yield return null;yield return null;
             Assert.That(game.Session.Phase,Is.EqualTo(FishingPhase.Landed));Assert.That(game.Progress.Data.catches.Count,Is.Zero);Assert.That(released,Is.Zero);
             Assert.That(game.Session.Tension,Is.EqualTo(heldLoad));
-            Assert.That(UnityEngine.Object.FindObjectsByType<Text>(FindObjectsSortMode.None).Any(t=>t.text.Contains("轻柔控线已达标")),Is.True);
+            Assert.That(TaskProgress.Gentle(game.Session.Catch),Is.True);
+            Assert.That(UnityEngine.Object.FindObjectsByType<Text>(FindObjectsSortMode.None).Any(t=>t.text.Contains("新朋友")),Is.True);
+            Assert.That(UnityEngine.Object.FindObjectsByType<Text>(FindObjectsSortMode.None).Any(t=>t.text.Contains("暂时无法保存")),Is.True);
             Assert.That(fish.semantic,Is.EqualTo("idle"));Directory.Delete(saveFile);
             yield return Click("记录并放流");yield return null;yield return null;
             Assert.That(game.Session.Phase,Is.EqualTo(FishingPhase.Ready));Assert.That(released,Is.EqualTo(1));Assert.That(game.Reeling,Is.False);

@@ -71,8 +71,8 @@ namespace OceanAngler
                 case "catches":return "在任意海域记录并放流 "+task.target+" 条鱼。";
                 case "species":return "发现并放流 "+task.target+" 种鱼，同种鱼不重复计数。";
                 case "habitat":return "在"+catalog.Habitat(task.targetId).name+"记录并放流 "+task.target+" 条鱼。";
-                case "safe":return "警戒时松手降张力，记录 "+task.target+" 次轻柔放流。";
-                case "standard":return "关闭初学辅助，以标准模式放流 "+task.target+" 条鱼。";
+                case "safe":return "轻柔地收鱼，记录 "+task.target+" 次放流。";
+                case "standard":return "可选挑战：关闭轻松钓鱼，以标准模式放流 "+task.target+" 条鱼。";
                 case "points":return "累计获得 "+task.target+" 研究积分，不会扣除。";
                 default:throw new ArgumentException("Unknown task kind");
             }

@@ -40,6 +40,7 @@ namespace OceanAngler
         FishingPhase lastPhase;
         bool lastPause;
         int parentAnswer;
+        int lastTension=-1,lastRetrieve=-1;
         public string FocusedFish => focusedFish;
         public float ModelYaw { get; private set; }
         public float ModelZoom { get; private set; } = 1;
@@ -81,8 +82,9 @@ namespace OceanAngler
                 {
                     tensionFill.rectTransform.anchorMax = new Vector2(game.Session.Tension,1); progressFill.rectTransform.anchorMax = new Vector2(game.Session.Progress,1);
                     tensionFill.color = game.Session.Tension > .8f ? Gold : Teal;
-                    tensionText.text = "张力  " + Mathf.RoundToInt(game.Session.Tension*100) + "%" + (game.Session.Tension > .8f ? "  ！" : "  安全");
-                    progressText.text = "收鱼  " + Mathf.RoundToInt(game.Session.Progress*100) + "%";
+                    int tension=Mathf.RoundToInt(game.Session.Tension*100),retrieve=Mathf.RoundToInt(game.Session.Progress*100);
+                    if(tension!=lastTension){lastTension=tension;tensionText.text = "张力  " + tension + "%" + (game.Session.Tension > .8f ? "  ！" : "  安全");}
+                    if(retrieve!=lastRetrieve){lastRetrieve=retrieve;progressText.text = "收鱼  " + retrieve + "%";}
                 }
                 if (charging && actionText != null) actionText.text = "松手抛竿  " + Mathf.RoundToInt(Mathf.Clamp01((Time.unscaledTime-chargeStart)/1.5f)*100) + "%";
                 UpdateImmersiveHint();
@@ -92,6 +94,9 @@ namespace OceanAngler
         }
         void Rebuild()
         {
+            if(fishingHudBuilt&&Playing&&fishingHudLeft==game.Progress.Data.settings.leftHanded&&Vector2.Distance(fishingHudSize,new Vector2(Width,Height))<.5f)
+            {lastPhase=game.Session.Phase;lastPause=game.Session.Paused;ConfigureFishingHud();return;}
+            fishingHudBuilt=false;
             charging=false;
             if(gearScroll!=null)gearScrollPositions[renderedGearTab]=gearScroll.verticalNormalizedPosition;
             gearScroll=null;
@@ -154,11 +159,11 @@ namespace OceanAngler
         }
         void BindFishingInput(Button action)
         {
-            if (!game.Session.Paused && game.Session.Phase==FishingPhase.Fighting)
+            if (!game.Session.Paused && game.Session.Phase==FishingPhase.Fighting&&!game.Session.Assisted)
             {
                 action.onClick.RemoveAllListeners();action.gameObject.AddComponent<HoldInput>().changed=game.HoldReel;
             }
-            if (!game.Session.Paused && game.Session.Phase==FishingPhase.Ready)
+            if (!game.Session.Paused && game.Session.Phase==FishingPhase.Ready&&!game.EasyFishing)
             {
                 action.onClick.RemoveAllListeners();action.gameObject.AddComponent<HoldInput>().changed=down=>
                 {
@@ -169,11 +174,13 @@ namespace OceanAngler
         }
         void MainAction()
         {
-            if(game.Session.Paused) { game.Pause(false);return; }
+            if(game.Session.Paused)return;
             switch(game.Session.Phase)
             {
+                case FishingPhase.Ready:if(game.EasyFishing)game.Cast(.6f);break;
                 case FishingPhase.Bite:game.Strike();break;
-                case FishingPhase.Landed:game.Release();break;
+                case FishingPhase.Fighting:if(game.Session.Assisted)game.ToggleEasyReel();break;
+                case FishingPhase.Landed:if(game.Session.Assisted)game.ReleaseAndContinue();else game.Release();break;
                 case FishingPhase.Escaped:game.Retry();break;
             }
         }
@@ -187,7 +194,7 @@ namespace OceanAngler
             if(game.Session.Paused)return "进度已保留。准备好后点继续，游戏才会恢复。";
             switch(game.Session.Phase) {case FishingPhase.Ready:return "按住蓄力，松手抛竿。轻点也能抛出。首次探索有辅助陪伴。";case FishingPhase.Casting:return "观察拟饵落水，寻找鱼群。";case FishingPhase.Waiting:return "观察拟饵，等咬钩提示再提竿。";case FishingPhase.Bite:return "点一下提竿，让鱼线轻轻绷紧。";case FishingPhase.Fighting:return game.Session.Assisted?"按住收线，松手降张力。张力过高时，辅助会帮你松线。":"按住收线，松手降张力。看到警戒提示就及时松手。";case FishingPhase.Landed:return "记录体长和重量，再把它放回海里。积分会和记录一起保存。";default:return "已有积分不会减少，随时可以再试一次。";}
         }
-        string ActionName() => game.Session.Paused?"继续探索":game.Session.Phase==FishingPhase.Ready?"按住蓄力 · 松手抛竿":game.Session.Phase==FishingPhase.Fighting?"按住收线":game.Session.Phase==FishingPhase.Bite?"提竿":game.Session.Phase==FishingPhase.Landed?"记录并放流":game.Session.Phase==FishingPhase.Escaped?"再试一次":game.Session.Phase==FishingPhase.Casting?"等待落水":"等待咬钩";
+        string ActionName() => game.Session.Paused?"继续探索":game.Continuing?"鱼儿游回海里":game.Session.Phase==FishingPhase.Ready?(game.EasyFishing?"点一下抛竿":"按住蓄力 · 松手抛竿"):game.Session.Phase==FishingPhase.Fighting?(game.Session.Assisted?(game.Reeling?"收鱼中 · 点一下停":"点一下收鱼"):"按住收线"):game.Session.Phase==FishingPhase.Bite?"提竿":game.Session.Phase==FishingPhase.Landed?(game.Session.Assisted?"记录再钓":"记录并放流"):game.Session.Phase==FishingPhase.Escaped?"再试一次":game.Session.Phase==FishingPhase.Casting?"等待落水":"等待咬钩";
         void BuildJournal()=>BuildCompactJournal();
         void BuildGear()
         {
@@ -248,9 +255,9 @@ namespace OceanAngler
             var s=game.Progress.Data.settings;
             if(group=="操作")
             {
-                Setting(panel,70,"初学辅助",s.assisted,()=>game.Configure(x=>x.assisted=!x.assisted));
+                Setting(panel,70,"轻松钓鱼",s.assisted,()=>game.Configure(x=>x.assisted=!x.assisted));
                 Setting(panel,138,"左手操作",s.leftHanded,()=>game.Configure(x=>x.leftHanded=!x.leftHanded));
-                Label(panel,"辅助会在张力过高时帮忙松线。",18,Muted,24,212,-48,54);
+                Label(panel,"开启：自动提竿，点一下收鱼。关闭可体验张力挑战。",18,Muted,24,212,-48,54);
             }
             else if(group=="声音")
             {
@@ -331,9 +338,9 @@ namespace OceanAngler
             var obj=new GameObject("Label",typeof(RectTransform),typeof(Text));var rt=obj.GetComponent<RectTransform>();rt.SetParent(parent,false);rt.anchorMin=new Vector2(right?1:0,1);rt.anchorMax=new Vector2(w<=0?1:right?1:0,1);rt.pivot=new Vector2(0,1);rt.anchoredPosition=new Vector2(x,-y);rt.sizeDelta=new Vector2(w,h);
             var t=obj.GetComponent<Text>();t.font=font;t.fontSize=size;t.color=color;t.text=text;t.alignment=align;t.horizontalOverflow=HorizontalWrapMode.Wrap;t.verticalOverflow=VerticalWrapMode.Truncate;t.raycastTarget=false;return t;
         }
-        Button Button(Transform parent,string text,float x,float y,float w,float h,Action click,Color color)
+        Button Button(Transform parent,string text,float x,float y,float w,float h,Action click,Color color,bool phaseAware=false)
         {
-            var rt=FixedBox(parent,"Button",color,x,y,w,h);var b=rt.gameObject.AddComponent<Button>();b.targetGraphic=rt.GetComponent<Image>();b.onClick.AddListener(()=>click());
+            var rt=FixedBox(parent,"Button",color,x,y,w,h);var b=phaseAware?(Button)rt.gameObject.AddComponent<FishingActionButton>():rt.gameObject.AddComponent<Button>();b.targetGraphic=rt.GetComponent<Image>();b.onClick.AddListener(()=>click());
             var t=Label(rt,text,23,Color.white,12,4,-24,h-8,false,TextAnchor.MiddleCenter);var colors=b.colors;colors.disabledColor=new Color(.35f,.43f,.46f,.8f);b.colors=colors;return b;
         }
         void OnDestroy() { if(game!=null)game.Changed-=Dirty; }

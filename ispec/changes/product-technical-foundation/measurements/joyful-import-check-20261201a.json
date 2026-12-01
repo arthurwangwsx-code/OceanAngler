@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "1c59b77c-f05b-4ae9-9493-ee3100e68ea3",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "a41532923abb6cbb8503b9725e74d70f7566c377b707c383cd36ef0f2f26d4d3",
+    "category": "test",
+    "executable": "python3",
+    "startedAt": "2026-12-01T06:23:12.880Z",
+    "finishedAt": "2026-12-01T06:23:23.329Z",
+    "durationMs": 10404.573124999999,
+    "exitCode": 1,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "args": [
+      "tools/game.py",
+      "cheek-import-check",
+      "--label",
+      "joyfulcheek20261201a"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "tools/game.py",
+    "cheek-import-check",
+    "--label",
+    "joyfulcheek20261201a"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 1,
+  "startedAt": "2026-12-01T06:23:12.880Z",
+  "finishedAt": "2026-12-01T06:23:23.329Z",
+  "durationMs": 10404.573124999999
+}

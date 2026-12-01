@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "f8fb7491-a619-4453-bb0f-387bed585178",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "e99e58eb9ba6682e9b4f362b37e1ad6147eb49faf945916a2ae8815a743d835d",
+    "category": "compile",
+    "executable": "Blender",
+    "startedAt": "2026-11-25T18:30:43.215Z",
+    "finishedAt": "2026-11-25T18:30:47.054Z",
+    "durationMs": 3813.883041,
+    "exitCode": 0,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Blender.app/Contents/MacOS/Blender",
+    "args": [
+      "--background",
+      "art/source/bluefin/Bluefin.blend",
+      "--threads",
+      "4",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "tools/art_bluefin_cheek_seam.py"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "--background",
+    "art/source/bluefin/Bluefin.blend",
+    "--threads",
+    "4",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "tools/art_bluefin_cheek_seam.py"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 0,
+  "startedAt": "2026-11-25T18:30:43.215Z",
+  "finishedAt": "2026-11-25T18:30:47.054Z",
+  "durationMs": 3813.883041
+}

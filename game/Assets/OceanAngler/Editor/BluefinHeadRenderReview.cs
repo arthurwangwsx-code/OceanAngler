@@ -15,13 +15,15 @@ namespace OceanAngler.Editor
     public static class BluefinHeadRenderReview
     {
         [Serializable] sealed class View
-        {public int lod,side,repeatPixels,noBumpPixels,noSpecularPixels,skinGillPixels;public string motion;public float phase;}
+        {public int lod,side,repeatPixels,noBumpPixels,noSpecularPixels,skinGillPixels,noLipsPixels,noLipsNoBumpPixels;public string motion;public float phase;public MouthMeshAblation.Component[] components;}
         [Serializable] sealed class Receipt
         {
             public string status="RUNNING",graphics,target,platform,scope="Imported runtime head macro, private material ablations only. No natural motion, Player, device, science or final art acceptance.";
             public int samples,images;public List<View> views=new List<View>();
         }
         static IEnumerator job;
+        static bool topology;
+        public static void CaptureTopology(){topology=true;Capture();}
         public static void Capture(){job=Run();EditorApplication.update+=Step;}
         static void Step()
         {
@@ -35,7 +37,7 @@ namespace OceanAngler.Editor
             var receipt=new Receipt{graphics=SystemInfo.graphicsDeviceType.ToString(),platform=EditorUserBuildSettings.activeBuildTarget.ToString()};
             int prior=QualitySettings.GetQualityLevel(),medium=Array.IndexOf(QualitySettings.names,"Medium");if(medium<0)throw new InvalidOperationException("Production Medium required");
             var priorDefault=GraphicsSettings.defaultRenderPipeline;QualitySettings.SetQualityLevel(medium,true);var priorMedium=QualitySettings.renderPipeline;
-            GameObject root=null;Camera camera=null;Light light=null;RenderTexture target=null;Material noBump=null,noSpecular=null;
+            GameObject root=null;Camera camera=null;Light light=null;RenderTexture target=null;Material noBump=null,noSpecular=null;Mesh noLips=null;
             try
             {
                 EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
@@ -79,15 +81,25 @@ namespace OceanAngler.Editor
                     Materials(noBump,false);yield return null;yield return null;view.noBumpPixels=Changed(production,Draw(name+"-control-no-bump"));
                     Materials(noSpecular,false);yield return null;yield return null;view.noSpecularPixels=Changed(production,Draw(name+"-control-no-specular"));
                     Materials(null,true);yield return null;yield return null;view.skinGillPixels=Changed(production,Draw(name+"-control-skin-gill"));
-                    Materials(null,false);foreach(var m in new[]{noBump,noSpecular})UnityEngine.Object.DestroyImmediate(m);noBump=noSpecular=null;
+                    Materials(null,false);
+                    if(topology)
+                    {
+                        var active=renderers.Single(r=>r.name.EndsWith("_LOD"+lod));var source=active.sharedMesh;
+                        noLips=MouthMeshAblation.WithoutLips(active,root.transform,out view.components);active.sharedMesh=noLips;
+                        yield return null;yield return null;view.noLipsPixels=Changed(production,Draw(name+"-control-no-lips"));
+                        Materials(noBump,false);yield return null;yield return null;view.noLipsNoBumpPixels=Changed(production,Draw(name+"-control-no-lips-no-bump"));
+                        active.sharedMesh=source;Materials(null,false);UnityEngine.Object.DestroyImmediate(noLips);noLips=null;
+                    }
+                    foreach(var m in new[]{noBump,noSpecular})UnityEngine.Object.DestroyImmediate(m);noBump=noSpecular=null;
                     root.GetComponent<AuthoredFishVisual>().ReleasePresentation();UnityEngine.Object.DestroyImmediate(root);root=null;
                 }
-                if(receipt.views.Count!=12||receipt.images!=60)throw new InvalidOperationException("Incomplete diagnosis set");receipt.status=receipt.views.All(v=>v.repeatPixels==0)?"PASS":"PARTIAL";
+                if(receipt.views.Count!=12||receipt.images!=(topology?84:60))throw new InvalidOperationException("Incomplete diagnosis set");receipt.status=receipt.views.All(v=>v.repeatPixels==0)?"PASS":"PARTIAL";
             }
             finally
             {
                 if(receipt.status=="RUNNING")receipt.status="FAIL";File.WriteAllText(Path.Combine(folder,"receipt.json"),JsonUtility.ToJson(receipt,true));
                 if(root!=null){root.GetComponent<AuthoredFishVisual>().ReleasePresentation();UnityEngine.Object.DestroyImmediate(root);}foreach(var m in new[]{noBump,noSpecular})if(m!=null)UnityEngine.Object.DestroyImmediate(m);
+                if(noLips!=null)UnityEngine.Object.DestroyImmediate(noLips);
                 if(camera!=null)camera.targetTexture=null;if(target!=null){target.Release();UnityEngine.Object.DestroyImmediate(target);}if(camera!=null)UnityEngine.Object.DestroyImmediate(camera.gameObject);if(light!=null)UnityEngine.Object.DestroyImmediate(light.gameObject);QualitySettings.renderPipeline=priorMedium;GraphicsSettings.defaultRenderPipeline=priorDefault;QualitySettings.SetQualityLevel(prior,true);
             }
             if(receipt.status!="PASS")throw new InvalidOperationException("Keep all first/repeated frames and inspect the differences");

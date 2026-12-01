@@ -84,7 +84,8 @@ namespace OceanAngler
         {
             Canvas.ForceUpdateCanvases();var ui=GetComponent<GameUI>();JourneyRequire(ui.Playing,"immersive-active-play");
             var buttons=FindObjectsByType<Button>(FindObjectsSortMode.None).Where(b=>b.isActiveAndEnabled).ToArray();
-            JourneyRequire(buttons.Length==2&&buttons.Any(b=>b.GetComponentInChildren<Text>()?.text=="暂停"),"immersive-only-pause-and-current-action");
+            bool releaseChoice=game.Session.Phase==FishingPhase.Landed&&game.Session.Assisted;
+            JourneyRequire(buttons.Length==(releaseChoice?3:2)&&buttons.Any(b=>b.GetComponentInChildren<Text>()?.text=="暂停")&&(!releaseChoice||buttons.Any(b=>b.GetComponentInChildren<Text>()?.text=="记录并放流")),releaseChoice?"immersive-result-two-release-choices":"immersive-only-pause-and-current-action");
             JourneyRequire(!FindObjectsByType<Transform>(FindObjectsSortMode.None).Any(t=>new[]{"Header","Navigation","Footer","Info","Controls","Preparation"}.Contains(t.name)),"immersive-no-global-chrome-or-panels");
             var regions=new List<Rect>();float p=DisplayMetrics.PixelsPerPoint;var safe=DisplayMetrics.SafeArea;
             // Include visible panel backgrounds as well as declared HUD regions.

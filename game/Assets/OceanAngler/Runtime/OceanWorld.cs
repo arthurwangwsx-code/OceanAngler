@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 namespace OceanAngler
 {
@@ -18,10 +19,16 @@ namespace OceanAngler
         Vector3 releaseStart,releaseHeading;
         bool awaitingNextFish;
         const float ReleaseDuration=2.4f;
+        readonly Dictionary<string,Transform> fishCache=new Dictionary<string,Transform>();
+        readonly Dictionary<string,Vector3> cachedHookPositions=new Dictionary<string,Vector3>();
+        readonly List<string> fishUsage=new List<string>();
+        string discoveredFish;int discoveredCount=-1;bool fishDiscovered;
+        public int CachedFishCount=>fishCache.Count;
         public void ResetProfilePresentation()
         {
             releasing=null;awaitingNextFish=false;releaseTime=0;visualTime=0;
             cameraInitialized=false;splashBegan=float.NegativeInfinity;
+            discoveredFish=null;discoveredCount=-1;
         }
         void Start()
         {
@@ -50,14 +57,25 @@ namespace OceanAngler
         }
         void SelectFish(string id)
         {
-            if(fishRoot!=null)Destroy(fishRoot.gameObject);
+            if(fishRoot!=null)fishRoot.gameObject.SetActive(false);
+            if(fishCache.TryGetValue(id,out var cached))
+            {
+                fishRoot=cached;fish=fishRoot.GetComponent<FishVisual>();
+                fishUsage.Remove(id);fishUsage.Add(id);fishId=id;
+                fishHookLocal=cachedHookPositions[id];CacheJournalGeometryBounds();return;
+            }
             string resource=id=="trevally"?"Models/Bluefin":id=="halibut"?"Models/Halibut":null;
             var authored=resource==null?null:Resources.Load<GameObject>(resource);
             if(resource!=null&&authored==null)throw new InvalidOperationException("Missing authored fish "+id);
             if(authored!=null){fishRoot=Instantiate(authored).transform;fish=fishRoot.GetComponent<AuthoredFishVisual>();}
             else{fishRoot=new GameObject("Fish-"+id).transform;var prototype=fishRoot.gameObject.AddComponent<FishModel>();prototype.Initialize(game.Content.Fish(id));fish=prototype;}
             fishId=id;
+            fishCache.Add(id,fishRoot);fishUsage.Add(id);
+            // One habitat has four catchable species. Retain only four visual
+            // instances, rather than rebuilding meshes/materials every cast.
+            if(fishUsage.Count>4){string oldest=fishUsage[0];fishUsage.RemoveAt(0);Destroy(fishCache[oldest].gameObject);fishCache.Remove(oldest);cachedHookPositions.Remove(oldest);}
             fishHookLocal=fishRoot.InverseTransformPoint(fish.HookPosition);
+            cachedHookPositions.Add(id,fishHookLocal);
             CacheJournalGeometryBounds();
         }
         void BeginRelease(CatchRecord caught)
@@ -102,7 +120,9 @@ namespace OceanAngler
             fishRoot.localScale=Vector3.one*(journal?ui.ModelZoom:1);
             fishRoot.rotation=journal?JournalRotation():pose.fishRotation;
             if(releasing!=null)PresentRelease(game.Session.Paused);
-            bool discovered=game.Progress.Data.catches.Exists(c=>c.fishId==fishId);fish.SetSilhouette(journal&&!discovered&&!game.DeveloperMode);
+            if(discoveredFish!=fishId||discoveredCount!=data.catches.Count)
+            {discoveredFish=fishId;discoveredCount=data.catches.Count;fishDiscovered=data.catches.Exists(c=>c.fishId==fishId);}
+            fish.SetSilhouette(journal&&!fishDiscovered&&!game.DeveloperMode);
             float t=game.Session.Tension;
             if(ui.InspectingGear)
             {
@@ -123,6 +143,6 @@ namespace OceanAngler
             Observations.Present(ui.ObservingSpecies,view,ui.Compact,reduced,Time.unscaledDeltaTime);
             if(activeHabitat!=null&&activeHabitat.lighting!=null)activeHabitat.lighting.AimCameraFill(view);
         }
-        void OnDestroy(){if(game!=null)game.Released-=BeginRelease;if(activeHabitat!=null)Destroy(activeHabitat.gameObject);}
+        void OnDestroy(){if(game!=null)game.Released-=BeginRelease;if(activeHabitat!=null)Destroy(activeHabitat.gameObject);foreach(var visual in fishCache.Values)if(visual!=null)Destroy(visual.gameObject);fishCache.Clear();fishUsage.Clear();cachedHookPositions.Clear();}
     }
 }

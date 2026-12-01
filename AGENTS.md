@@ -13,5 +13,5 @@ TestFlight 仅核实的本人内部组，不创建公开邀请、不启用外部
 
 ## 本机构建空间治理
 完整构建、测试、导出、安装、取证流水线必须通过 `python3 tools/storage_gate.py --expected-gib N -- COMMAND ARG`，保守申报峰值增长；共享CLI为 `/Users/ai/project/_workspace/tools/build_storage.py`，异机由 PERSONAL_BUILD_STORAGE_TOOL 指定。单个Unity/Xcode子进程适配不能替代整个流水线的外层锁。
-每日实测空闲目标超过200 GB；120 GiB硬底线不变，预算须扣除所有活跃预留。拒绝或Busy不能通过降低申报、底线或绕过入口重试。未知工程不自动成为清理范围。
-复用稳定SDK/配置缓存；保留最新两份完整原生导出/发布版本，历史冻结内容须先核验归档再收尾。保留源码、WIP、签名、个人媒体、失败和被引用证据，禁止无审查删除build、Library或导出。收据记录来源、退出状态与证据位置。共享合同 `/Users/ai/project/_workspace/docs/build-storage-lifecycle.md` 是本机治理事实源；不能声称本适配器拦截所有直接工具调用。
+用户2026-11-27新决定覆盖旧策略：每日实测空闲至少300 GB，建议350 GB；120 GiB硬底线不变，预算须扣除所有活跃预留。拒绝或Busy不能通过降低申报、底线或绕过入口重试。未知工程不自动成为清理范围。
+复用稳定SDK/配置缓存；每项目／平台只保留最新完整可用发布／导出与必要当前缓存。历史可再生输出经项目归属、Git跟踪、来源、近期写入、打开文件和活动任务检查后可收尾，保留小型来源／验证／删除收据；不保证旧二进制与符号逐字节复现。保留源码、WIP、签名、真实用户数据、不可重建备份、最新证据和活动数据，禁止整目录删除混合build／.local。只关闭自己启动的模拟器。共享合同 `/Users/ai/project/_workspace/docs/build-storage-lifecycle.md` 是本机治理事实源；不能声称本适配器拦截所有直接工具调用。

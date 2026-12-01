@@ -57,10 +57,10 @@ namespace OceanAngler
             if(game.Session.Paused)return "点继续探索后，游戏才会恢复。";
             switch(game.Session.Phase)
             {
-                case FishingPhase.Ready:return "按住蓄力，松手抛竿。";
-                case FishingPhase.Waiting:return "等咬钩，再点提竿。";
-                case FishingPhase.Bite:return "鱼儿咬钩了，点提竿！";
-                case FishingPhase.Fighting:return "按住收线，松手降张力。";
+                case FishingPhase.Ready:return game.EasyFishing?"点一下抛竿，看看谁来了。":"按住蓄力，松手抛竿。";
+                case FishingPhase.Waiting:return game.Session.Assisted?"有鱼儿过来了！":"等咬钩，再点提竿。";
+                case FishingPhase.Bite:return game.Session.Assisted?"鱼儿上钩啦！":"鱼儿咬钩了，点提竿！";
+                case FishingPhase.Fighting:return game.Session.Assisted?(game.Reeling?"鱼儿越来越近啦！":"点一下收鱼，不用按住。"):"按住收线，松手降张力。";
                 case FishingPhase.Landed:return "记录后，放回海中。";
                 case FishingPhase.Escaped:return "已有积分不减少，再试一次吧。";
                 default:return "观察落水，寻找鱼群。";

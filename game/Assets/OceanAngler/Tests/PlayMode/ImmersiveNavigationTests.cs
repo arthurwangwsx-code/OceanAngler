@@ -55,7 +55,13 @@ namespace OceanAngler.Tests
             archive=Path.Combine(root,injectFocusLoss?"meter-focus-before-after":"meter-values-before-after");Assert.That(Directory.Exists(archive),Is.False);Directory.CreateDirectory(archive);
             foreach(string suffix in new[]{"",".bak",".tmp"}){string file=Path.Combine(root,"ocean-progress.json")+suffix;if(File.Exists(file)){string saved=Path.Combine(archive,"before"+suffix+".json");File.Move(file,saved);originals.Add(file,saved);}}
             yield return SceneManager.LoadSceneAsync("Bay",LoadSceneMode.Single);scene=SceneManager.GetSceneByName("Bay");yield return null;yield return null;game=UnityEngine.Object.FindFirstObjectByType<GameController>();
-            yield return RestTap("海域与装备");yield return RestTap("开始钓鱼");game.Cast(.6f);float deadline=Time.realtimeSinceStartup+20;
+            yield return RestTap("海域与装备");yield return RestTap("开始钓鱼");
+            // The tension-meter fixture exercises the optional standard mode.
+            // Complete the real first assisted record before opting into it.
+            game.Cast(.6f);
+            for(int step=0;step<600&&game.Session.Phase!=FishingPhase.Landed;step++)game.Session.Tick(.05f,game.Session.Phase==FishingPhase.Fighting);
+            Assert.That(game.Session.Phase,Is.EqualTo(FishingPhase.Landed));game.Release();game.Configure(s=>s.assisted=false);
+            game.Cast(.6f);float deadline=Time.realtimeSinceStartup+20;
             while(game.Session.Phase!=FishingPhase.Bite&&Time.realtimeSinceStartup<deadline)yield return null;Assert.That(game.Session.Phase,Is.EqualTo(FishingPhase.Bite));game.Strike();yield return null;yield return null;
             var ui=game.GetComponent<GameUI>();var flags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic;
             var progress=typeof(FishingSession).GetField("<Progress>k__BackingField",flags);var tension=typeof(FishingSession).GetField("<Tension>k__BackingField",flags);Assert.That(progress,Is.Not.Null);Assert.That(tension,Is.Not.Null);

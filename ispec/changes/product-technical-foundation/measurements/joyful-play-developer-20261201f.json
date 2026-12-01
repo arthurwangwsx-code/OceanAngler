@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "165fb5f0-b4b0-44d3-92c2-dda092e6be3a",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "03b1149aef230cb349089c76216c13e1c288ced556c50556c6788acf10f6f8fe",
+    "category": "test",
+    "executable": "python3",
+    "startedAt": "2026-12-01T07:08:23.793Z",
+    "finishedAt": "2026-12-01T07:08:50.978Z",
+    "durationMs": 27152.726834,
+    "exitCode": 0,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "args": [
+      "tools/game.py",
+      "tests",
+      "--test-platform",
+      "PlayMode",
+      "--test-filter",
+      "DeveloperModeTests",
+      "--label",
+      "joyfulplaydeveloper20261201f"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "tools/game.py",
+    "tests",
+    "--test-platform",
+    "PlayMode",
+    "--test-filter",
+    "DeveloperModeTests",
+    "--label",
+    "joyfulplaydeveloper20261201f"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 0,
+  "startedAt": "2026-12-01T07:08:23.793Z",
+  "finishedAt": "2026-12-01T07:08:50.978Z",
+  "durationMs": 27152.726834
+}

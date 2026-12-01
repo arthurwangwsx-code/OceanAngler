@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "0e6f2f91-586f-4cf4-865d-b955b936e8df",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "0b1639107893a029947f41b1cac74bd83dbfd4edf1fba6c01fe266c1b6cdc470",
+    "category": "compile",
+    "executable": "python3",
+    "startedAt": "2026-12-01T06:22:47.897Z",
+    "finishedAt": "2026-12-01T06:23:11.168Z",
+    "durationMs": 23199.467542,
+    "exitCode": 0,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "args": [
+      "tools/game.py",
+      "journal-envelope"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "tools/game.py",
+    "journal-envelope"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 0,
+  "startedAt": "2026-12-01T06:22:47.897Z",
+  "finishedAt": "2026-12-01T06:23:11.168Z",
+  "durationMs": 23199.467542
+}

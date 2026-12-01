@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "kind": "run-measurement",
+  "measurement": {
+    "id": "9e86c659-455b-41eb-9eed-be6432177c78",
+    "runId": null,
+    "stageId": "apply",
+    "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+    "commandDigest": "2a19d006d09704d6e9c35ed704b1da1006c9b0b745d96bf43dd04d1ac9c82c02",
+    "category": "test",
+    "executable": "Blender",
+    "startedAt": "2026-11-25T18:48:04.231Z",
+    "finishedAt": "2026-11-25T18:48:05.329Z",
+    "durationMs": 1070.018916,
+    "exitCode": 0,
+    "signal": null,
+    "errorCode": null
+  },
+  "invocation": {
+    "executable": "/Applications/Blender.app/Contents/MacOS/Blender",
+    "args": [
+      "--background",
+      "art/source/bluefin/Bluefin.blend",
+      "--threads",
+      "4",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/mouth-lod-qa/source-invariants-e.py",
+      "--",
+      "aftere"
+    ],
+    "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b"
+  },
+  "argv": [
+    "/Applications/Blender.app/Contents/MacOS/Blender",
+    "--background",
+    "art/source/bluefin/Bluefin.blend",
+    "--threads",
+    "4",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b/.local/mouth-lod-qa/source-invariants-e.py",
+    "--",
+    "aftere"
+  ],
+  "cwd": "/Users/ai/Documents/Codex/2026-11-23/1-3d-2-3-a-b",
+  "exitCode": 0,
+  "startedAt": "2026-11-25T18:48:04.231Z",
+  "finishedAt": "2026-11-25T18:48:05.329Z",
+  "durationMs": 1070.018916
+}

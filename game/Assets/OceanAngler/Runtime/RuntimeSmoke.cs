@@ -18,6 +18,8 @@ namespace OceanAngler
         IEnumerator Start()
         {
             var args=LaunchArguments.Get();int developer=Array.IndexOf(args,"--ocean-developer-review");
+            int joyful=Array.IndexOf(args,"--ocean-joyful-review");
+            if(joyful>=0&&joyful+1<args.Length){yield return RunJoyfulReview(args[joyful+1],true,true);yield break;}
             if(developer>=0&&developer+2<args.Length){yield return RunDeveloperReview(args[developer+1],args[developer+2],true,true);yield break;}
             int rigDetail=Array.IndexOf(args,"--ocean-rig-detail-review");
             if(rigDetail>=0&&rigDetail+1<args.Length){yield return RunRigDetailReview(args[rigDetail+1],true,true);yield break;}
@@ -287,7 +289,15 @@ namespace OceanAngler
             receipt.status=receipt.failures.Count==0?"PASS":"FAIL";finished=true;WriteJourney();Debug.Log("OCEAN_JOURNEY_"+receipt.status);
             if(journeyQuit)Application.Quit(receipt.failures.Count==0?0:1);
         }
-        Button MatchReviewButton(string text,bool exact)=>FindObjectsByType<Button>(FindObjectsSortMode.None).FirstOrDefault(b=>b.isActiveAndEnabled&&b.interactable&&(exact?b.GetComponentInChildren<Text>()?.text==text:b.GetComponentInChildren<Text>()?.text.StartsWith(text)==true));
+        Button MatchReviewButton(string text,bool exact)
+        {
+            // Older review scripts request the original semantic controls.
+            // Resolve them to the actual visible new UI, without hidden hooks.
+            if(text=="初学辅助")text="轻松钓鱼";
+            if(text=="按住蓄力"&&game.EasyFishing)text="点一下抛竿";
+            if(text=="按住收线"&&game.Session.Assisted)text=game.Reeling?"收鱼中 · 点一下停":"点一下收鱼";
+            return FindObjectsByType<Button>(FindObjectsSortMode.None).FirstOrDefault(b=>b.isActiveAndEnabled&&b.interactable&&(exact?b.GetComponentInChildren<Text>()?.text==text:b.GetComponentInChildren<Text>()?.text.StartsWith(text)==true));
+        }
         void TapVisibleReviewControl(Button control)
         {
             Canvas.ForceUpdateCanvases();var rt=control.GetComponent<RectTransform>();var point=RectTransformUtility.WorldToScreenPoint(null,rt.TransformPoint(rt.rect.center));var data=new PointerEventData(EventSystem.current){position=point,button=PointerEventData.InputButton.Left};var hits=new List<RaycastResult>();EventSystem.current.RaycastAll(data,hits);
@@ -338,6 +348,8 @@ namespace OceanAngler
         void Pointer(Button b,bool down)
         {
             if(b==null)return;
+            if(b.isActiveAndEnabled&&b.interactable&&game.Session.Phase==FishingPhase.Fighting&&game.Session.Assisted&&b.GetComponent<HoldInput>()==null)
+            {if(game.Reeling!=down)TapVisibleReviewControl(b);return;}
             Canvas.ForceUpdateCanvases();var rect=b.GetComponent<RectTransform>();var point=RectTransformUtility.WorldToScreenPoint(null,rect.TransformPoint(rect.rect.center));
             var data=new PointerEventData(EventSystem.current){position=point,button=PointerEventData.InputButton.Left};
             if(down)
@@ -355,6 +367,13 @@ namespace OceanAngler
                 ExecuteEvents.Execute(b.gameObject,data,ExecuteEvents.pointerDownHandler);
             }
             else ExecuteEvents.Execute(b.gameObject,data,ExecuteEvents.pointerUpHandler);
+            // Legacy hold-oriented scenarios now issue visible toggle clicks
+            // for easy retrieval. New joyful scenarios use complete tap events.
+            if(b.isActiveAndEnabled&&b.interactable&&b.GetComponent<HoldInput>()==null)
+            {
+                if(!down&&game.Session.Phase==FishingPhase.Ready&&game.EasyFishing&&b.GetComponentInChildren<Text>().text=="点一下抛竿")
+                    ExecuteEvents.Execute(b.gameObject,data,ExecuteEvents.pointerClickHandler);
+            }
         }
         void Require(bool condition,string name){if(condition){if(!receipt.checks.Contains(name))receipt.checks.Add(name);}else if(!receipt.failures.Contains(name))receipt.failures.Add(name);}
         void CaptureReflection(BayPlanarReflection reflection)
@@ -401,6 +420,7 @@ namespace OceanAngler
         }
         void Update()
         {
+            if(joyfulFrames!=null&&!finished&&receipt.captureEnabled&&joyfulFrames.Count<36000)joyfulFrames.Add(Time.unscaledDeltaTime*1000);
             if(receipt!=null&&!finished&&Time.realtimeSinceStartup-began>(gearReviewMode?180:journeyMode?(completeContent?2700:1800):100))
             {
                 receipt.failures.Add("Runtime smoke timed out");

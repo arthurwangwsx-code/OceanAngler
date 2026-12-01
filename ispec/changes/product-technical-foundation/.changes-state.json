@@ -669,6 +669,22 @@
       "checkedAt": "2026-11-25T17:34:40.714Z",
       "durationMs": 217.89937499999996,
       "outcome": "accepted"
+    },
+    {
+      "stageId": "apply",
+      "runId": null,
+      "operation": "start",
+      "checkedAt": "2026-11-25T18:14:56.268Z",
+      "durationMs": 174.083959,
+      "outcome": "accepted"
+    },
+    {
+      "stageId": "apply",
+      "runId": null,
+      "operation": "start",
+      "checkedAt": "2026-12-01T06:07:23.625Z",
+      "durationMs": 175.3118750000001,
+      "outcome": "accepted"
     }
   ],
   "measurementJournal": {
@@ -20337,6 +20353,666 @@
       "executable": "python3",
       "commandDigest": "36ccb5cfd71aa7d286a085fb1c72fa2edb465a2362caa9ca0009c641ab90c667",
       "receiptPath": "measurements/hero-surface-record-integrity-b-20261126a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "982db4e1-f620-4562-ad78-31e271d89f93",
+      "startedAt": "2026-11-25T18:17:58.560Z",
+      "executable": "Blender",
+      "commandDigest": "56eca1c4c542d0fab160a157f30cab1bc3fc7bdc1c473c2c1e893b4db3cb3c9c",
+      "receiptPath": "measurements/mouth-lod-source-diagnostic-20261126a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "3284c71c-25af-4239-b0ac-82f308236009",
+      "startedAt": "2026-11-25T18:18:00.983Z",
+      "executable": "python3",
+      "commandDigest": "98795ca32dee5af422659039a0b9428d2ac4ddf96b0da4e85c58a89d5da6099f",
+      "receiptPath": "measurements/mouth-lod-gpu-diagnostic-20261126a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "771e3dba-7eab-40f1-857e-efc5bd5dd92e",
+      "startedAt": "2026-11-25T18:23:09.818Z",
+      "executable": "Blender",
+      "commandDigest": "23d1a398526451839e36271b6ace4c3f90d74946a1b54f09992154964a3cce12",
+      "receiptPath": "measurements/mouth-lod-seam-diagnostic-20261126a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "fbdf989d-f7d6-4ee8-8fbd-544583f26b53",
+      "startedAt": "2026-11-25T18:30:38.567Z",
+      "executable": "Blender",
+      "commandDigest": "17b48fc3c95bc8d4e4f4e4b8fe6059793c629202379faaafa610466f4adb477b",
+      "receiptPath": "measurements/mouth-lod-invariants-before-20261126a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "c7d2fa8e-f50a-4fd8-a991-e794e9adbafd",
+      "startedAt": "2026-11-25T18:30:41.242Z",
+      "executable": "Blender",
+      "commandDigest": "7de37268a43f566ecb65551782ce724596aa73b5968baec3795dbbbfc717d228",
+      "receiptPath": "measurements/mouth-lod-seam-red-20261126a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "f8fb7491-a619-4453-bb0f-387bed585178",
+      "startedAt": "2026-11-25T18:30:43.215Z",
+      "executable": "Blender",
+      "commandDigest": "e99e58eb9ba6682e9b4f362b37e1ad6147eb49faf945916a2ae8815a743d835d",
+      "receiptPath": "measurements/mouth-lod-repair-20261126a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "b7c30137-c2fe-4405-92b8-d7b998f5c68b",
+      "startedAt": "2026-11-25T18:30:47.517Z",
+      "executable": "Blender",
+      "commandDigest": "7de37268a43f566ecb65551782ce724596aa73b5968baec3795dbbbfc717d228",
+      "receiptPath": "measurements/mouth-lod-seam-green-20261126a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "da31d131-1e3d-4f33-9a0c-1d7ffb3ee4d5",
+      "startedAt": "2026-11-25T18:30:49.619Z",
+      "executable": "Blender",
+      "commandDigest": "064afe3a1f0c5e15302c7a93462c2a22fb90a29cd59eccb8b220f1fbe5cc631c",
+      "receiptPath": "measurements/mouth-lod-invariants-after-20261126a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "46787a46-6c60-4bb1-af10-a1ab19b5bdeb",
+      "startedAt": "2026-11-25T18:30:51.600Z",
+      "executable": "Blender",
+      "commandDigest": "230caf483c3242cb059a8002b6407e0a589ef2cccfff26fbbde7d4bd6d1553e2",
+      "receiptPath": "measurements/mouth-lod-source-20261126a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "ce91b01b-e295-454f-91ea-0cc884c32e86",
+      "startedAt": "2026-11-25T18:30:55.192Z",
+      "executable": "python3",
+      "commandDigest": "2ad64e011f1f235358552982cfd511ff622ea32200546f09e2eb3465190c866f",
+      "receiptPath": "measurements/mouth-lod-import-20261126a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "947b2616-a8a6-47b9-9257-af414fed4143",
+      "startedAt": "2026-11-25T18:31:10.455Z",
+      "executable": "python3",
+      "commandDigest": "0b1639107893a029947f41b1cac74bd83dbfd4edf1fba6c01fe266c1b6cdc470",
+      "receiptPath": "measurements/mouth-lod-envelopes-20261126a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "828b09de-d7c8-447b-aae9-ace6fcd1035a",
+      "startedAt": "2026-11-25T18:31:20.049Z",
+      "executable": "python3",
+      "commandDigest": "af4c4019470256673a62d8751a554930946e03605ac07b81a3ca5d5c7955af87",
+      "receiptPath": "measurements/mouth-lod-gpu-after-20261126a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "f94d69c5-ea98-432a-9b37-a1157a5d371c",
+      "startedAt": "2026-11-25T18:31:33.058Z",
+      "executable": "python3",
+      "commandDigest": "c6e619de0d21d04d1a22f414b7f15793f51ab5f63a00397735b805715ec2de14",
+      "receiptPath": "measurements/mouth-lod-editor-20261126a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "4adabb46-054f-4a97-aa32-2247a33ebc4f",
+      "startedAt": "2026-11-25T18:37:40.066Z",
+      "executable": "python3",
+      "commandDigest": "12dd609be5d1e2ce585f2118d9bbc01449cb36d45cf178abb7cbb241c8d52cc4",
+      "receiptPath": "measurements/mouth-lod-retain-a-20261126b.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "1c901716-edc0-4eec-9219-3f0f64c521ee",
+      "startedAt": "2026-11-25T18:37:40.547Z",
+      "executable": "Blender",
+      "commandDigest": "7de37268a43f566ecb65551782ce724596aa73b5968baec3795dbbbfc717d228",
+      "receiptPath": "measurements/mouth-lod-full-muzzle-red-20261126b.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "2c0c1829-4383-4e0b-9bd4-fe4f6c1fe1b3",
+      "startedAt": "2026-11-25T18:37:43.054Z",
+      "executable": "Blender",
+      "commandDigest": "824b9f86c40d6f5799eead8c7a220d96bd1476f6dd58c3280797b6280722ac2c",
+      "receiptPath": "measurements/mouth-lod-repair-b-20261126b.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "39edafae-de87-42ca-bec8-8d86207ad8b1",
+      "startedAt": "2026-11-25T18:37:47.214Z",
+      "executable": "Blender",
+      "commandDigest": "7de37268a43f566ecb65551782ce724596aa73b5968baec3795dbbbfc717d228",
+      "receiptPath": "measurements/mouth-lod-full-muzzle-green-20261126b.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "540967f1-43fc-4a5a-aa90-62961ce7270e",
+      "startedAt": "2026-11-25T18:37:49.290Z",
+      "executable": "Blender",
+      "commandDigest": "3744f2f934bb8db1b9013c0737aa99e8f37bf419ed54500a0faf01bbe0733dcd",
+      "receiptPath": "measurements/mouth-lod-invariants-after-b-20261126b.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "5015ff79-641f-4e7a-b961-a3e012cdb789",
+      "startedAt": "2026-11-25T18:37:50.797Z",
+      "executable": "Blender",
+      "commandDigest": "230caf483c3242cb059a8002b6407e0a589ef2cccfff26fbbde7d4bd6d1553e2",
+      "receiptPath": "measurements/mouth-lod-source-b-20261126b.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "976ec53d-8403-4387-b295-1f64f3c4ea8c",
+      "startedAt": "2026-11-25T18:42:31.034Z",
+      "executable": "python3",
+      "commandDigest": "f68ae2c124daba1c0cba0d339d68a486eebbb776d8b8777dd966824c2c950533",
+      "receiptPath": "measurements/mouth-lod-retain-b-20261126c.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "c12e5c0a-02f8-4381-b2f3-4fbe4f7912f5",
+      "startedAt": "2026-11-25T18:42:31.533Z",
+      "executable": "Blender",
+      "commandDigest": "824b9f86c40d6f5799eead8c7a220d96bd1476f6dd58c3280797b6280722ac2c",
+      "receiptPath": "measurements/mouth-lod-repair-c-20261126c.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "f1a3d885-2538-45e3-b686-a2eef2c75cbc",
+      "startedAt": "2026-11-25T18:47:56.496Z",
+      "executable": "Blender",
+      "commandDigest": "824b9f86c40d6f5799eead8c7a220d96bd1476f6dd58c3280797b6280722ac2c",
+      "receiptPath": "measurements/mouth-lod-repair-e-20261126e.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "001689dd-f94b-4697-944b-4d49c483091f",
+      "startedAt": "2026-11-25T18:48:02.415Z",
+      "executable": "Blender",
+      "commandDigest": "7de37268a43f566ecb65551782ce724596aa73b5968baec3795dbbbfc717d228",
+      "receiptPath": "measurements/mouth-lod-full-muzzle-e-20261126e.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "9e86c659-455b-41eb-9eed-be6432177c78",
+      "startedAt": "2026-11-25T18:48:04.231Z",
+      "executable": "Blender",
+      "commandDigest": "2a19d006d09704d6e9c35ed704b1da1006c9b0b745d96bf43dd04d1ac9c82c02",
+      "receiptPath": "measurements/mouth-lod-invariants-after-e-20261126e.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "3e132817-85e8-4e1b-be5c-824afbdd0663",
+      "startedAt": "2026-11-25T18:48:05.740Z",
+      "executable": "Blender",
+      "commandDigest": "230caf483c3242cb059a8002b6407e0a589ef2cccfff26fbbde7d4bd6d1553e2",
+      "receiptPath": "measurements/mouth-lod-source-e-20261126e.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "b5e44642-4341-4e4a-ad44-223d889e7842",
+      "startedAt": "2026-11-25T18:48:08.988Z",
+      "executable": "python3",
+      "commandDigest": "2ad64e011f1f235358552982cfd511ff622ea32200546f09e2eb3465190c866f",
+      "receiptPath": "measurements/mouth-lod-import-e-20261126e.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "d4ad7fde-24aa-44a2-abbb-0220d94089a2",
+      "startedAt": "2026-11-25T18:48:21.283Z",
+      "executable": "python3",
+      "commandDigest": "0b1639107893a029947f41b1cac74bd83dbfd4edf1fba6c01fe266c1b6cdc470",
+      "receiptPath": "measurements/mouth-lod-envelopes-e-20261126e.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "3f8bb001-7100-490f-8879-bac2f73aeebb",
+      "startedAt": "2026-11-25T18:48:30.976Z",
+      "executable": "python3",
+      "commandDigest": "4a89231b71d85924fca36addb594abcaf6f1bf67fb1f468aa51aba7d83958bbd",
+      "receiptPath": "measurements/mouth-lod-import-check-e-20261126e.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "5cee351e-0d70-4d69-bbfa-ca08b7f01d38",
+      "startedAt": "2026-11-25T18:53:30.483Z",
+      "executable": "python3",
+      "commandDigest": "8dadf9a15972a5c4e96f28aa254af1ecd4f5664dea807b41473344f23736dff7",
+      "receiptPath": "measurements/mouth-lod-import-diagnostic-f-20261126f.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "e2e",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "abc8d6fb-3df2-4090-bcfa-43e54a4d5682",
+      "startedAt": "2026-11-25T18:53:40.370Z",
+      "executable": "python3",
+      "commandDigest": "ce713255bf49cb1ad24db1d26978bf393efac55cc02b7b477b01d222fc4612db",
+      "receiptPath": "measurements/mouth-lod-gpu-after-f-20261126f.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "3f9a8224-59ee-4881-8ca3-e4858051bbf6",
+      "startedAt": "2026-12-01T06:21:01.934Z",
+      "executable": "python3",
+      "commandDigest": "f53dc40da81843d7457a60a548139e77fe5e34b03c99c45df2819416af5ccf32",
+      "receiptPath": "measurements/joyful-font-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "4924ce51-4720-4383-8161-e49ad70b86cb",
+      "startedAt": "2026-12-01T06:21:48.121Z",
+      "executable": "Blender",
+      "commandDigest": "7de37268a43f566ecb65551782ce724596aa73b5968baec3795dbbbfc717d228",
+      "receiptPath": "measurements/joyful-export-reference-red-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "8db4b28e-a5ec-4e35-939e-a7abdbf55318",
+      "startedAt": "2026-12-01T06:21:53.825Z",
+      "executable": "Blender",
+      "commandDigest": "824b9f86c40d6f5799eead8c7a220d96bd1476f6dd58c3280797b6280722ac2c",
+      "receiptPath": "measurements/joyful-repair-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "d1fff170-4e2a-498c-ac75-0b55c538eebc",
+      "startedAt": "2026-12-01T06:22:01.024Z",
+      "executable": "Blender",
+      "commandDigest": "7de37268a43f566ecb65551782ce724596aa73b5968baec3795dbbbfc717d228",
+      "receiptPath": "measurements/joyful-export-reference-green-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "cb1c619c-fecf-4874-9564-26618251d56d",
+      "startedAt": "2026-12-01T06:22:02.855Z",
+      "executable": "Blender",
+      "commandDigest": "b4ae8824af710a53bd4c559d44037a314638ccf75c02ef725bf9bde66f0ef95d",
+      "receiptPath": "measurements/joyful-invariants-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "b865f2bb-b245-4b64-8164-9e964d1f60b2",
+      "startedAt": "2026-12-01T06:22:04.513Z",
+      "executable": "Blender",
+      "commandDigest": "230caf483c3242cb059a8002b6407e0a589ef2cccfff26fbbde7d4bd6d1553e2",
+      "receiptPath": "measurements/joyful-source-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "9a2a994f-ebcb-4b40-8dfa-e864406767ee",
+      "startedAt": "2026-12-01T06:22:09.543Z",
+      "executable": "python3",
+      "commandDigest": "2ad64e011f1f235358552982cfd511ff622ea32200546f09e2eb3465190c866f",
+      "receiptPath": "measurements/joyful-import-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "0e6f2f91-586f-4cf4-865d-b955b936e8df",
+      "startedAt": "2026-12-01T06:22:47.897Z",
+      "executable": "python3",
+      "commandDigest": "0b1639107893a029947f41b1cac74bd83dbfd4edf1fba6c01fe266c1b6cdc470",
+      "receiptPath": "measurements/joyful-envelopes-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "1c59b77c-f05b-4ae9-9493-ee3100e68ea3",
+      "startedAt": "2026-12-01T06:23:12.880Z",
+      "executable": "python3",
+      "commandDigest": "a41532923abb6cbb8503b9725e74d70f7566c377b707c383cd36ef0f2f26d4d3",
+      "receiptPath": "measurements/joyful-import-check-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "094f8930-0cea-461c-ad24-44c428d7d4ad",
+      "startedAt": "2026-12-01T06:31:04.686Z",
+      "executable": "python3",
+      "commandDigest": "007ec8e6e69172b5d26bd89864d9d73332a3d2e8b970f7c334a6baab469020ed",
+      "receiptPath": "measurements/joyful-quarantine-20261201b.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "c3e68e05-8714-4ceb-9b93-9ba8cd5a3641",
+      "startedAt": "2026-12-01T06:31:05.254Z",
+      "executable": "python3",
+      "commandDigest": "f53dc40da81843d7457a60a548139e77fe5e34b03c99c45df2819416af5ccf32",
+      "receiptPath": "measurements/joyful-font-20261201b.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "36ca260b-01a5-4b1f-b8b4-c8b07547e7ce",
+      "startedAt": "2026-12-01T06:31:16.740Z",
+      "executable": "Blender",
+      "commandDigest": "230caf483c3242cb059a8002b6407e0a589ef2cccfff26fbbde7d4bd6d1553e2",
+      "receiptPath": "measurements/joyful-source-20261201b.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "a20ebb35-05cd-4066-a8bb-36d65f607437",
+      "startedAt": "2026-12-01T06:31:20.554Z",
+      "executable": "python3",
+      "commandDigest": "2ad64e011f1f235358552982cfd511ff622ea32200546f09e2eb3465190c866f",
+      "receiptPath": "measurements/joyful-import-20261201b.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "ca3b8fcc-4ab7-4c15-8c7d-a5dc0cf1cd66",
+      "startedAt": "2026-12-01T06:31:33.099Z",
+      "executable": "python3",
+      "commandDigest": "c6e619de0d21d04d1a22f414b7f15793f51ab5f63a00397735b805715ec2de14",
+      "receiptPath": "measurements/joyful-editor-20261201b.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "a6795680-451a-4122-b4d4-90eb4504daea",
+      "startedAt": "2026-12-01T06:33:46.766Z",
+      "executable": "python3",
+      "commandDigest": "3923c8c1429b69760f08498a4ac93fd5f823d8b8134b04abb3e6934295a491f2",
+      "receiptPath": "measurements/joyful-play-joyful-20261201b.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "f80d5cc5-013c-4bcf-997c-7679754b9f4e",
+      "startedAt": "2026-12-01T06:37:59.364Z",
+      "executable": "python3",
+      "commandDigest": "f53dc40da81843d7457a60a548139e77fe5e34b03c99c45df2819416af5ccf32",
+      "receiptPath": "measurements/joyful-font-20261201c.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "a8ca92d6-4b1b-42f3-bc45-bded3e3fb972",
+      "startedAt": "2026-12-01T06:38:10.704Z",
+      "executable": "python3",
+      "commandDigest": "a4a2a53881cf38bdc3d74d0923952dfdd9ec97a9f5c833dbeb4454ddcbf9f2a3",
+      "receiptPath": "measurements/joyful-play-joyful-20261201c.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "1a99e8cc-1d61-4d17-9833-08660241b615",
+      "startedAt": "2026-12-01T06:41:10.338Z",
+      "executable": "python3",
+      "commandDigest": "f3f1705325547d05199c03b5cbde2ea0ff8b2c0146c8293b687ad59e30033467",
+      "receiptPath": "measurements/joyful-play-joyful-20261201d.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "c58c0faa-886f-48f9-bed3-6ed922ec86b9",
+      "startedAt": "2026-12-01T06:51:30.470Z",
+      "executable": "python3",
+      "commandDigest": "f53dc40da81843d7457a60a548139e77fe5e34b03c99c45df2819416af5ccf32",
+      "receiptPath": "measurements/joyful-font-20261201e.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "compile",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "88eb960c-8094-4956-a4d6-01ba53c34a9a",
+      "startedAt": "2026-12-01T06:51:42.091Z",
+      "executable": "python3",
+      "commandDigest": "019e01d84191c3e8b56f42de1c92574f3c75c11ac5d4c91ef7d459c2aaa14dd8",
+      "receiptPath": "measurements/joyful-prepare-20261201e.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "5eb7b992-945f-4358-abd7-4e6078a8ada5",
+      "startedAt": "2026-12-01T06:51:52.646Z",
+      "executable": "python3",
+      "commandDigest": "c6e619de0d21d04d1a22f414b7f15793f51ab5f63a00397735b805715ec2de14",
+      "receiptPath": "measurements/joyful-editor-20261201e.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "4457f0f2-5dbb-43cc-978c-bdc1ad56eb7a",
+      "startedAt": "2026-12-01T06:53:54.476Z",
+      "executable": "python3",
+      "commandDigest": "5e646a4896fbd94540f23d7f1e3880284c3cdae67133dcfba17fab51b85b1618",
+      "receiptPath": "measurements/joyful-play-joyful-20261201e.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "aa6f86a8-533f-47d6-b95f-88fb38f92bc0",
+      "startedAt": "2026-12-01T06:57:14.438Z",
+      "executable": "python3",
+      "commandDigest": "a7e5a03e6a5df6ad4d12a5d1f8ba521162ee36a11216b700f7d53e782744370f",
+      "receiptPath": "measurements/joyful-play-developer-20261201e.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "8a1a7330-d038-4333-a3f1-892934699846",
+      "startedAt": "2026-12-01T06:57:42.348Z",
+      "executable": "python3",
+      "commandDigest": "3f7d090b3997a7767c4cd27213040ddfd4613d9148af06c5876d48d6d5608e9c",
+      "receiptPath": "measurements/joyful-play-world-20261201e.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "5fad126c-032e-45f5-9273-724b4c4a2f3c",
+      "startedAt": "2026-12-01T07:04:59.799Z",
+      "executable": "python3",
+      "commandDigest": "c32aece8a684fdc14e969643e0c7e5a0998378009ebfea382759a3a8a645fb26",
+      "receiptPath": "measurements/joyful-play-joyful-20261201f.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "165fb5f0-b4b0-44d3-92c2-dda092e6be3a",
+      "startedAt": "2026-12-01T07:08:23.793Z",
+      "executable": "python3",
+      "commandDigest": "03b1149aef230cb349089c76216c13e1c288ced556c50556c6788acf10f6f8fe",
+      "receiptPath": "measurements/joyful-play-developer-20261201f.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "63323e4c-9ca0-48e0-9192-588898a7d91c",
+      "startedAt": "2026-12-01T07:08:51.353Z",
+      "executable": "python3",
+      "commandDigest": "7dc884f7efd4f55fa44a6d5ed740cfa527900e4a7cc7d5d1c1a94b9db4c07f51",
+      "receiptPath": "measurements/joyful-play-world-20261201f.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "668695ab-47c7-4478-8ad1-ffad3d29c1ce",
+      "startedAt": "2026-12-01T07:09:05.575Z",
+      "executable": "python3",
+      "commandDigest": "d4081bd6ae9ed66fefe5b509735e41bb05d8c24adfcfb24c2d3d22230302dd3b",
+      "receiptPath": "measurements/joyful-play-immersive-20261201f.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "lint",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "b18f9d0b-1c43-43af-b2e5-60aeae63b706",
+      "startedAt": "2026-12-01T07:28:44.565Z",
+      "executable": "python3",
+      "commandDigest": "e35253cf3988eae365eabf9816a9701313ecd041e9c021fb5cc80729a8ac92d6",
+      "receiptPath": "measurements/joyful-static-20261201a.json"
+    },
+    {
+      "runId": null,
+      "stageId": "apply",
+      "category": "test",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "id": "047fd136-2481-4eed-a10f-d05e896cdce9",
+      "startedAt": "2026-12-01T07:34:40.186Z",
+      "executable": "python3",
+      "commandDigest": "f34ef36a580cb02312f2f01b062750cd217fe53b579546ce9e39c9d9356e1721",
+      "receiptPath": "measurements/joyful-freeze-audit-20261201a.json"
     }
   ],
   "runMeasurements": [
@@ -52521,6 +53197,1146 @@
       "receipt": {
         "path": "measurements/hero-surface-record-integrity-b-20261126a.json",
         "sha256": "24edb812f70938c1ceff483f40dc2a69207e5cf1a66fc53bbeb535f58417bd17"
+      }
+    },
+    {
+      "id": "982db4e1-f620-4562-ad78-31e271d89f93",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "56eca1c4c542d0fab160a157f30cab1bc3fc7bdc1c473c2c1e893b4db3cb3c9c",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:17:58.560Z",
+      "finishedAt": "2026-11-25T18:18:00.576Z",
+      "durationMs": 1967.779375,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-source-diagnostic-20261126a.json",
+        "sha256": "6b2af94405f47567c6ac66c620bcb3f21f320cc844a854c655f891c3c98d7aa4"
+      }
+    },
+    {
+      "id": "3284c71c-25af-4239-b0ac-82f308236009",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "98795ca32dee5af422659039a0b9428d2ac4ddf96b0da4e85c58a89d5da6099f",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-11-25T18:18:00.983Z",
+      "finishedAt": "2026-11-25T18:18:17.462Z",
+      "durationMs": 16449.94125,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-gpu-diagnostic-20261126a.json",
+        "sha256": "77427ed3ccb37ea09520962e35d0003d368bc567ebd66e13b259792ab4282166"
+      }
+    },
+    {
+      "id": "771e3dba-7eab-40f1-857e-efc5bd5dd92e",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "23d1a398526451839e36271b6ace4c3f90d74946a1b54f09992154964a3cce12",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:23:09.818Z",
+      "finishedAt": "2026-11-25T18:23:12.125Z",
+      "durationMs": 2263.399792,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-seam-diagnostic-20261126a.json",
+        "sha256": "385cc35f59a6c12c8bc1935d04ec15cc4b58eba3b8ccee5bb35f3fca7dd013bd"
+      }
+    },
+    {
+      "id": "fbdf989d-f7d6-4ee8-8fbd-544583f26b53",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "17b48fc3c95bc8d4e4f4e4b8fe6059793c629202379faaafa610466f4adb477b",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:30:38.567Z",
+      "finishedAt": "2026-11-25T18:30:40.800Z",
+      "durationMs": 2198.052917,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-invariants-before-20261126a.json",
+        "sha256": "b27d82f31d9ef9759ad0039ada1408fe8e7e60729d63c92a2d31eaa0720be031"
+      }
+    },
+    {
+      "id": "c7d2fa8e-f50a-4fd8-a991-e794e9adbafd",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "7de37268a43f566ecb65551782ce724596aa73b5968baec3795dbbbfc717d228",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:30:41.242Z",
+      "finishedAt": "2026-11-25T18:30:42.767Z",
+      "durationMs": 1497.338125,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-seam-red-20261126a.json",
+        "sha256": "0dfe742fa782dc0e857a12e3658f7da026c2510abbe3f954a9ef53800502af27"
+      }
+    },
+    {
+      "id": "f8fb7491-a619-4453-bb0f-387bed585178",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "e99e58eb9ba6682e9b4f362b37e1ad6147eb49faf945916a2ae8815a743d835d",
+      "category": "compile",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:30:43.215Z",
+      "finishedAt": "2026-11-25T18:30:47.054Z",
+      "durationMs": 3813.883041,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-repair-20261126a.json",
+        "sha256": "354c9930981707a349dd6146c11e5200f690bf44673cf45c0bf077f525fa38ea"
+      }
+    },
+    {
+      "id": "b7c30137-c2fe-4405-92b8-d7b998f5c68b",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "7de37268a43f566ecb65551782ce724596aa73b5968baec3795dbbbfc717d228",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:30:47.517Z",
+      "finishedAt": "2026-11-25T18:30:49.178Z",
+      "durationMs": 1630.252708,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-seam-green-20261126a.json",
+        "sha256": "743a6f6f36bdd7c3c9d4d8bcef4ef81c50032eda3714997bed1dc2da91a72f04"
+      }
+    },
+    {
+      "id": "da31d131-1e3d-4f33-9a0c-1d7ffb3ee4d5",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "064afe3a1f0c5e15302c7a93462c2a22fb90a29cd59eccb8b220f1fbe5cc631c",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:30:49.619Z",
+      "finishedAt": "2026-11-25T18:30:51.158Z",
+      "durationMs": 1504.4009999999998,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-invariants-after-20261126a.json",
+        "sha256": "669aa3bc959ba6da8cd014adb018d28e5b3071bce654b903bc57698c5ac4801a"
+      }
+    },
+    {
+      "id": "46787a46-6c60-4bb1-af10-a1ab19b5bdeb",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "230caf483c3242cb059a8002b6407e0a589ef2cccfff26fbbde7d4bd6d1553e2",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:30:51.600Z",
+      "finishedAt": "2026-11-25T18:30:54.741Z",
+      "durationMs": 3111.880375,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-source-20261126a.json",
+        "sha256": "45fe823967ce801554602c4c3395fc53bfc3e9286071d782c85bf5ade416ee75"
+      }
+    },
+    {
+      "id": "ce91b01b-e295-454f-91ea-0cc884c32e86",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "2ad64e011f1f235358552982cfd511ff622ea32200546f09e2eb3465190c866f",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-11-25T18:30:55.192Z",
+      "finishedAt": "2026-11-25T18:31:09.329Z",
+      "durationMs": 14110.460958,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-import-20261126a.json",
+        "sha256": "42c018262b9cb80a57a96299d9875381938f632bb371e43b01257883ac8c9371"
+      }
+    },
+    {
+      "id": "947b2616-a8a6-47b9-9257-af414fed4143",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "0b1639107893a029947f41b1cac74bd83dbfd4edf1fba6c01fe266c1b6cdc470",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-11-25T18:31:10.455Z",
+      "finishedAt": "2026-11-25T18:31:19.647Z",
+      "durationMs": 9162.922541,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-envelopes-20261126a.json",
+        "sha256": "a81a94b98a36823560d2af6e61dde81c19ed2d76c293c1894546adf8aa555ed9"
+      }
+    },
+    {
+      "id": "828b09de-d7c8-447b-aae9-ace6fcd1035a",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "af4c4019470256673a62d8751a554930946e03605ac07b81a3ca5d5c7955af87",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-11-25T18:31:20.049Z",
+      "finishedAt": "2026-11-25T18:31:32.656Z",
+      "durationMs": 12579.738458,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-gpu-after-20261126a.json",
+        "sha256": "e0e341ed5a9f6da0a09ca963f1b89aa81e5992ffef6ec5ffed78a58b8e5cac1c"
+      }
+    },
+    {
+      "id": "f94d69c5-ea98-432a-9b37-a1157a5d371c",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "c6e619de0d21d04d1a22f414b7f15793f51ab5f63a00397735b805715ec2de14",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-11-25T18:31:33.058Z",
+      "finishedAt": "2026-11-25T18:33:32.476Z",
+      "durationMs": 119377.528416,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-editor-20261126a.json",
+        "sha256": "746eb9c577313870387195a0acdf80041854642fc7b0993aaf6871280c5b3651"
+      }
+    },
+    {
+      "id": "4adabb46-054f-4a97-aa32-2247a33ebc4f",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "12dd609be5d1e2ce585f2118d9bbc01449cb36d45cf178abb7cbb241c8d52cc4",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-11-25T18:37:40.066Z",
+      "finishedAt": "2026-11-25T18:37:40.156Z",
+      "durationMs": 52.57391700000005,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-retain-a-20261126b.json",
+        "sha256": "fe4b1a1ac675aa00767d84a459af0a8a8d042d1016e4b8ca0d0de1ebe5dd1029"
+      }
+    },
+    {
+      "id": "1c901716-edc0-4eec-9219-3f0f64c521ee",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "7de37268a43f566ecb65551782ce724596aa73b5968baec3795dbbbfc717d228",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:37:40.547Z",
+      "finishedAt": "2026-11-25T18:37:42.657Z",
+      "durationMs": 2082.645125,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-full-muzzle-red-20261126b.json",
+        "sha256": "df7e3fa558f6ec068a9149f08e5c86b3ddcf65cf5be3e7e9bed17aca4d158059"
+      }
+    },
+    {
+      "id": "2c0c1829-4383-4e0b-9bd4-fe4f6c1fe1b3",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "824b9f86c40d6f5799eead8c7a220d96bd1476f6dd58c3280797b6280722ac2c",
+      "category": "compile",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:37:43.054Z",
+      "finishedAt": "2026-11-25T18:37:46.747Z",
+      "durationMs": 3664.823333,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-repair-b-20261126b.json",
+        "sha256": "f031f34c76a840949285d7255fc588a80cf3e573bd376868fc92835b80b1ff68"
+      }
+    },
+    {
+      "id": "39edafae-de87-42ca-bec8-8d86207ad8b1",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "7de37268a43f566ecb65551782ce724596aa73b5968baec3795dbbbfc717d228",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:37:47.214Z",
+      "finishedAt": "2026-11-25T18:37:48.829Z",
+      "durationMs": 1585.859333,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-full-muzzle-green-20261126b.json",
+        "sha256": "064447b663eb3c0156aafc2dd16d00015dcd44ebed7bd2bc4d5aecccaaa77465"
+      }
+    },
+    {
+      "id": "540967f1-43fc-4a5a-aa90-62961ce7270e",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "3744f2f934bb8db1b9013c0737aa99e8f37bf419ed54500a0faf01bbe0733dcd",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:37:49.290Z",
+      "finishedAt": "2026-11-25T18:37:50.394Z",
+      "durationMs": 1076.991417,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-invariants-after-b-20261126b.json",
+        "sha256": "6694e88caa40555bdbca958aef122b612a49d43f117273804b9d91e0f73283a8"
+      }
+    },
+    {
+      "id": "5015ff79-641f-4e7a-b961-a3e012cdb789",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "230caf483c3242cb059a8002b6407e0a589ef2cccfff26fbbde7d4bd6d1553e2",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:37:50.797Z",
+      "finishedAt": "2026-11-25T18:37:53.461Z",
+      "durationMs": 2636.037458,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-source-b-20261126b.json",
+        "sha256": "ce680fa36514bb4c760ce62b7c69fd087939219385e5ef6510fcabca27e5e911"
+      }
+    },
+    {
+      "id": "976ec53d-8403-4387-b295-1f64f3c4ea8c",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "f68ae2c124daba1c0cba0d339d68a486eebbb776d8b8777dd966824c2c950533",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-11-25T18:42:31.034Z",
+      "finishedAt": "2026-11-25T18:42:31.123Z",
+      "durationMs": 51.85500000000002,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-retain-b-20261126c.json",
+        "sha256": "f23f65ec0ace04715f38fd9377d63d6ff30bd2085d147b2b4b250fec57e54aa3"
+      }
+    },
+    {
+      "id": "c12e5c0a-02f8-4381-b2f3-4fbe4f7912f5",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "824b9f86c40d6f5799eead8c7a220d96bd1476f6dd58c3280797b6280722ac2c",
+      "category": "compile",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:42:31.533Z",
+      "finishedAt": "2026-11-25T18:42:33.374Z",
+      "durationMs": 1813.712375,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-repair-c-20261126c.json",
+        "sha256": "22a89fa93fef799126fa7b4ff6a0e3e7de5d920625f4de67b4a08056bd461fc1"
+      }
+    },
+    {
+      "id": "f1a3d885-2538-45e3-b686-a2eef2c75cbc",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "824b9f86c40d6f5799eead8c7a220d96bd1476f6dd58c3280797b6280722ac2c",
+      "category": "compile",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:47:56.496Z",
+      "finishedAt": "2026-11-25T18:48:01.999Z",
+      "durationMs": 5468.263417,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-repair-e-20261126e.json",
+        "sha256": "8d55f69d801e1f7786d401200f6efbf02dd7ce6ea9ad6ed906e6c1c572b2f2d4"
+      }
+    },
+    {
+      "id": "001689dd-f94b-4697-944b-4d49c483091f",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "7de37268a43f566ecb65551782ce724596aa73b5968baec3795dbbbfc717d228",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:48:02.415Z",
+      "finishedAt": "2026-11-25T18:48:03.817Z",
+      "durationMs": 1372.282791,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-full-muzzle-e-20261126e.json",
+        "sha256": "eadaa73f72c2dbab3d380f5bc6aefdbf098b65fcc13f8b8958abca647cff086b"
+      }
+    },
+    {
+      "id": "9e86c659-455b-41eb-9eed-be6432177c78",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "2a19d006d09704d6e9c35ed704b1da1006c9b0b745d96bf43dd04d1ac9c82c02",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:48:04.231Z",
+      "finishedAt": "2026-11-25T18:48:05.329Z",
+      "durationMs": 1070.018916,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-invariants-after-e-20261126e.json",
+        "sha256": "d1232f30c171fa752e65f3b3524301916f926feb7ba212b3a6a96340e3b2cc04"
+      }
+    },
+    {
+      "id": "3e132817-85e8-4e1b-be5c-824afbdd0663",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "230caf483c3242cb059a8002b6407e0a589ef2cccfff26fbbde7d4bd6d1553e2",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-11-25T18:48:05.740Z",
+      "finishedAt": "2026-11-25T18:48:08.583Z",
+      "durationMs": 2812.415291,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-source-e-20261126e.json",
+        "sha256": "3e3ab1c7122790fcc044ca51bbc5257e128a2725af34288b95177e35d65cff23"
+      }
+    },
+    {
+      "id": "b5e44642-4341-4e4a-ad44-223d889e7842",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "2ad64e011f1f235358552982cfd511ff622ea32200546f09e2eb3465190c866f",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-11-25T18:48:08.988Z",
+      "finishedAt": "2026-11-25T18:48:20.722Z",
+      "durationMs": 11707.258041000001,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-import-e-20261126e.json",
+        "sha256": "d37eb4285c815e3a964ae609beb32f239054dc59248d8d7427e9d322601b8246"
+      }
+    },
+    {
+      "id": "d4ad7fde-24aa-44a2-abbb-0220d94089a2",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "0b1639107893a029947f41b1cac74bd83dbfd4edf1fba6c01fe266c1b6cdc470",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-11-25T18:48:21.283Z",
+      "finishedAt": "2026-11-25T18:48:30.581Z",
+      "durationMs": 9261.186959,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-envelopes-e-20261126e.json",
+        "sha256": "e9c685bf42c5215af5e2174977b7639db34174127a85a741ef5e899ee5d84aa9"
+      }
+    },
+    {
+      "id": "3f8bb001-7100-490f-8879-bac2f73aeebb",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "4a89231b71d85924fca36addb594abcaf6f1bf67fb1f468aa51aba7d83958bbd",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-11-25T18:48:30.976Z",
+      "finishedAt": "2026-11-25T18:48:37.030Z",
+      "durationMs": 6024.3465,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-import-check-e-20261126e.json",
+        "sha256": "74e525cf624e8b3c23c0b1a61af8b3f747b7f3386c233e3f2cd9605bd8a975c6"
+      }
+    },
+    {
+      "id": "5cee351e-0d70-4d69-bbfa-ca08b7f01d38",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "8dadf9a15972a5c4e96f28aa254af1ecd4f5664dea807b41473344f23736dff7",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-11-25T18:53:30.483Z",
+      "finishedAt": "2026-11-25T18:53:39.835Z",
+      "durationMs": 9299.833499999999,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-import-diagnostic-f-20261126f.json",
+        "sha256": "c00ae716fabf5f148df96608d78b266be7431f6a1ec343dceb19f1264498b441"
+      }
+    },
+    {
+      "id": "abc8d6fb-3df2-4090-bcfa-43e54a4d5682",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "ce713255bf49cb1ad24db1d26978bf393efac55cc02b7b477b01d222fc4612db",
+      "category": "e2e",
+      "executable": "python3",
+      "startedAt": "2026-11-25T18:53:40.370Z",
+      "finishedAt": "2026-11-25T18:53:53.134Z",
+      "durationMs": 12736.849624999999,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/mouth-lod-gpu-after-f-20261126f.json",
+        "sha256": "9beb483d0abaed9eb8a45c068f5189129af26ad4c471fe984b28ecdd9b2f92c1"
+      }
+    },
+    {
+      "id": "3f9a8224-59ee-4881-8ca3-e4858051bbf6",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "f53dc40da81843d7457a60a548139e77fe5e34b03c99c45df2819416af5ccf32",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:21:01.934Z",
+      "finishedAt": "2026-12-01T06:21:45.091Z",
+      "durationMs": 42943.512917,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-font-20261201a.json",
+        "sha256": "1fd9c24e6f42bd4da9baf17de3f68b6c5265febdde07b938bde225d9c820405e"
+      }
+    },
+    {
+      "id": "4924ce51-4720-4383-8161-e49ad70b86cb",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "7de37268a43f566ecb65551782ce724596aa73b5968baec3795dbbbfc717d228",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-12-01T06:21:48.121Z",
+      "finishedAt": "2026-12-01T06:21:53.075Z",
+      "durationMs": 4879.32325,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-export-reference-red-20261201a.json",
+        "sha256": "741b919f14e784990ebe2842460dfd8f4f7cfc75549196c6baedeb4a83463511"
+      }
+    },
+    {
+      "id": "8db4b28e-a5ec-4e35-939e-a7abdbf55318",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "824b9f86c40d6f5799eead8c7a220d96bd1476f6dd58c3280797b6280722ac2c",
+      "category": "compile",
+      "executable": "Blender",
+      "startedAt": "2026-12-01T06:21:53.825Z",
+      "finishedAt": "2026-12-01T06:22:00.656Z",
+      "durationMs": 6788.656125,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-repair-20261201a.json",
+        "sha256": "3fc0bfe6f4a14f86ca23f6fc7d5204c75a568ea88708b9c964c8c46d45821db7"
+      }
+    },
+    {
+      "id": "d1fff170-4e2a-498c-ac75-0b55c538eebc",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "7de37268a43f566ecb65551782ce724596aa73b5968baec3795dbbbfc717d228",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-12-01T06:22:01.024Z",
+      "finishedAt": "2026-12-01T06:22:02.416Z",
+      "durationMs": 1365.009,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-export-reference-green-20261201a.json",
+        "sha256": "4f7e672a3c973372c2b8e5bafe5183b29a93944a5397429f63adf3951b5fb24e"
+      }
+    },
+    {
+      "id": "cb1c619c-fecf-4874-9564-26618251d56d",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "b4ae8824af710a53bd4c559d44037a314638ccf75c02ef725bf9bde66f0ef95d",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-12-01T06:22:02.855Z",
+      "finishedAt": "2026-12-01T06:22:04.015Z",
+      "durationMs": 1127.514209,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-invariants-20261201a.json",
+        "sha256": "ea7406fbb40e568b1028b9c523d96cec612e010e04ab6f94658d16c7db10fb8d"
+      }
+    },
+    {
+      "id": "b865f2bb-b245-4b64-8164-9e964d1f60b2",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "230caf483c3242cb059a8002b6407e0a589ef2cccfff26fbbde7d4bd6d1553e2",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-12-01T06:22:04.513Z",
+      "finishedAt": "2026-12-01T06:22:09.153Z",
+      "durationMs": 4606.790875000001,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-source-20261201a.json",
+        "sha256": "af9878d249b4d6043218318894d7112edeb9efc3aaeda8aaa54d688ec1dd027c"
+      }
+    },
+    {
+      "id": "9a2a994f-ebcb-4b40-8dfa-e864406767ee",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "2ad64e011f1f235358552982cfd511ff622ea32200546f09e2eb3465190c866f",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:22:09.543Z",
+      "finishedAt": "2026-12-01T06:22:46.014Z",
+      "durationMs": 36447.275083,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-import-20261201a.json",
+        "sha256": "ae73ba0b96b8f10b68aa42f4f3f46c8056a8c039574f1dd59e6af503a228fa43"
+      }
+    },
+    {
+      "id": "0e6f2f91-586f-4cf4-865d-b955b936e8df",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "0b1639107893a029947f41b1cac74bd83dbfd4edf1fba6c01fe266c1b6cdc470",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:22:47.897Z",
+      "finishedAt": "2026-12-01T06:23:11.168Z",
+      "durationMs": 23199.467542,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-envelopes-20261201a.json",
+        "sha256": "20324c9e2e282c1abd731c9d90a2d41d801d8b0ebd3925c19696bad6480a8982"
+      }
+    },
+    {
+      "id": "1c59b77c-f05b-4ae9-9493-ee3100e68ea3",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "a41532923abb6cbb8503b9725e74d70f7566c377b707c383cd36ef0f2f26d4d3",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:23:12.880Z",
+      "finishedAt": "2026-12-01T06:23:23.329Z",
+      "durationMs": 10404.573124999999,
+      "exitCode": 1,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-import-check-20261201a.json",
+        "sha256": "7ad2c894718392f6943eb42bebca5a0b118e39f00247ca0d7813fc7e0c78950c"
+      }
+    },
+    {
+      "id": "094f8930-0cea-461c-ad24-44c428d7d4ad",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "007ec8e6e69172b5d26bd89864d9d73332a3d2e8b970f7c334a6baab469020ed",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:31:04.686Z",
+      "finishedAt": "2026-12-01T06:31:04.871Z",
+      "durationMs": 148.659542,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-quarantine-20261201b.json",
+        "sha256": "0a58886190077256451317f23eadb38fcf14f3fab31c345a2ad9effe92ca0d52"
+      }
+    },
+    {
+      "id": "c3e68e05-8714-4ceb-9b93-9ba8cd5a3641",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "f53dc40da81843d7457a60a548139e77fe5e34b03c99c45df2819416af5ccf32",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:31:05.254Z",
+      "finishedAt": "2026-12-01T06:31:16.027Z",
+      "durationMs": 10747.882542000001,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-font-20261201b.json",
+        "sha256": "80791cc35f165b29d36fd66a9627f18be72001709e719ca8f92c05ab25735636"
+      }
+    },
+    {
+      "id": "36ca260b-01a5-4b1f-b8b4-c8b07547e7ce",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "230caf483c3242cb059a8002b6407e0a589ef2cccfff26fbbde7d4bd6d1553e2",
+      "category": "test",
+      "executable": "Blender",
+      "startedAt": "2026-12-01T06:31:16.740Z",
+      "finishedAt": "2026-12-01T06:31:20.156Z",
+      "durationMs": 3387.7524590000003,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-source-20261201b.json",
+        "sha256": "2521d58760e8d79cd3434d8d4c8d38b2d4b35f91397d4ddb4d59befa8c95c3c5"
+      }
+    },
+    {
+      "id": "a20ebb35-05cd-4066-a8bb-36d65f607437",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "2ad64e011f1f235358552982cfd511ff622ea32200546f09e2eb3465190c866f",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:31:20.554Z",
+      "finishedAt": "2026-12-01T06:31:32.703Z",
+      "durationMs": 12123.299167,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-import-20261201b.json",
+        "sha256": "f3f8ff0aafee5fab4c808680dad06e57c28430ac08b9a3415ad76ca1c2724775"
+      }
+    },
+    {
+      "id": "ca3b8fcc-4ab7-4c15-8c7d-a5dc0cf1cd66",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "c6e619de0d21d04d1a22f414b7f15793f51ab5f63a00397735b805715ec2de14",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:31:33.099Z",
+      "finishedAt": "2026-12-01T06:33:45.293Z",
+      "durationMs": 132159.016167,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-editor-20261201b.json",
+        "sha256": "6c96915b5ad261aec52230d71929e5fe659b79ea7b4b504fa0682d434ba494c9"
+      }
+    },
+    {
+      "id": "a6795680-451a-4122-b4d4-90eb4504daea",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "3923c8c1429b69760f08498a4ac93fd5f823d8b8134b04abb3e6934295a491f2",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:33:46.766Z",
+      "finishedAt": "2026-12-01T06:34:04.516Z",
+      "durationMs": 17706.580332999998,
+      "exitCode": 2,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-play-joyful-20261201b.json",
+        "sha256": "d7412c291266aed9e7af19de3d4400c7e1c8e6763a9c9786e9259326ec4e93c7"
+      }
+    },
+    {
+      "id": "f80d5cc5-013c-4bcf-997c-7679754b9f4e",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "f53dc40da81843d7457a60a548139e77fe5e34b03c99c45df2819416af5ccf32",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:37:59.364Z",
+      "finishedAt": "2026-12-01T06:38:10.106Z",
+      "durationMs": 10703.455584,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-font-20261201c.json",
+        "sha256": "16b8a8c9c1201f115a96f7b6784b51f29fad4902b3bd8086717944aff6bcb910"
+      }
+    },
+    {
+      "id": "a8ca92d6-4b1b-42f3-bc45-bded3e3fb972",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "a4a2a53881cf38bdc3d74d0923952dfdd9ec97a9f5c833dbeb4454ddcbf9f2a3",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:38:10.704Z",
+      "finishedAt": "2026-12-01T06:38:30.558Z",
+      "durationMs": 19827.787708,
+      "exitCode": 2,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-play-joyful-20261201c.json",
+        "sha256": "8e4c061f40e4c0104a6a49ef8db8fe574f52d67f8f465beeb98867c814dd75dc"
+      }
+    },
+    {
+      "id": "1a99e8cc-1d61-4d17-9833-08660241b615",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "f3f1705325547d05199c03b5cbde2ea0ff8b2c0146c8293b687ad59e30033467",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:41:10.338Z",
+      "finishedAt": "2026-12-01T06:44:32.897Z",
+      "durationMs": 202524.593084,
+      "exitCode": 2,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-play-joyful-20261201d.json",
+        "sha256": "137bf2888af9cc561b234ce3995e6804c04d171e1533920b6460d8908f5892b3"
+      }
+    },
+    {
+      "id": "c58c0faa-886f-48f9-bed3-6ed922ec86b9",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "f53dc40da81843d7457a60a548139e77fe5e34b03c99c45df2819416af5ccf32",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:51:30.470Z",
+      "finishedAt": "2026-12-01T06:51:41.387Z",
+      "durationMs": 10892.652291999999,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-font-20261201e.json",
+        "sha256": "6666f0f053a98dbf6a1a60de5e1a73dcfc1d70bf730de29d6e25c25329aa0685"
+      }
+    },
+    {
+      "id": "88eb960c-8094-4956-a4d6-01ba53c34a9a",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "019e01d84191c3e8b56f42de1c92574f3c75c11ac5d4c91ef7d459c2aaa14dd8",
+      "category": "compile",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:51:42.091Z",
+      "finishedAt": "2026-12-01T06:51:52.257Z",
+      "durationMs": 10128.491917,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-prepare-20261201e.json",
+        "sha256": "161b7a607122d0c8ce31135ddd56e3f91247b1edcbdc9a4ec1ddd5c2611b0502"
+      }
+    },
+    {
+      "id": "5eb7b992-945f-4358-abd7-4e6078a8ada5",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "c6e619de0d21d04d1a22f414b7f15793f51ab5f63a00397735b805715ec2de14",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:51:52.646Z",
+      "finishedAt": "2026-12-01T06:53:53.840Z",
+      "durationMs": 121168.00770900001,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-editor-20261201e.json",
+        "sha256": "d04e7d6a392e5f742f4729ca763ca1a304df217789ef1587f10192c7b05f5cb5"
+      }
+    },
+    {
+      "id": "4457f0f2-5dbb-43cc-978c-bdc1ad56eb7a",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "5e646a4896fbd94540f23d7f1e3880284c3cdae67133dcfba17fab51b85b1618",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:53:54.476Z",
+      "finishedAt": "2026-12-01T06:57:14.043Z",
+      "durationMs": 199533.424042,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-play-joyful-20261201e.json",
+        "sha256": "6a374689f34bca4b161825606221139521ed3bee248417723097ac1adcfc9039"
+      }
+    },
+    {
+      "id": "aa6f86a8-533f-47d6-b95f-88fb38f92bc0",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "a7e5a03e6a5df6ad4d12a5d1f8ba521162ee36a11216b700f7d53e782744370f",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:57:14.438Z",
+      "finishedAt": "2026-12-01T06:57:41.793Z",
+      "durationMs": 27325.460667,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-play-developer-20261201e.json",
+        "sha256": "763476018e754ee8c3d37d1424707db56e965c0f5303ffba8d2c98420a8a35bc"
+      }
+    },
+    {
+      "id": "8a1a7330-d038-4333-a3f1-892934699846",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "3f7d090b3997a7767c4cd27213040ddfd4613d9148af06c5876d48d6d5608e9c",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-12-01T06:57:42.348Z",
+      "finishedAt": "2026-12-01T06:57:51.579Z",
+      "durationMs": 9203.959958,
+      "exitCode": 2,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-play-world-20261201e.json",
+        "sha256": "92b876a4b0e1bb780dd0e20dcc09dddbbf6b6beba0576250190b9ef14f65c3db"
+      }
+    },
+    {
+      "id": "5fad126c-032e-45f5-9273-724b4c4a2f3c",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "c32aece8a684fdc14e969643e0c7e5a0998378009ebfea382759a3a8a645fb26",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-12-01T07:04:59.799Z",
+      "finishedAt": "2026-12-01T07:08:23.130Z",
+      "durationMs": 203292.816333,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-play-joyful-20261201f.json",
+        "sha256": "e9082419dadc450178f32bfcfb8e4c8ff4111e547ce72cdef3261f5f62d4450f"
+      }
+    },
+    {
+      "id": "165fb5f0-b4b0-44d3-92c2-dda092e6be3a",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "03b1149aef230cb349089c76216c13e1c288ced556c50556c6788acf10f6f8fe",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-12-01T07:08:23.793Z",
+      "finishedAt": "2026-12-01T07:08:50.978Z",
+      "durationMs": 27152.726834,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-play-developer-20261201f.json",
+        "sha256": "fbe3aec0234d8e987121bc30c33303d7ca11fd84bf16ba4b996edbb3605871e6"
+      }
+    },
+    {
+      "id": "63323e4c-9ca0-48e0-9192-588898a7d91c",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "7dc884f7efd4f55fa44a6d5ed740cfa527900e4a7cc7d5d1c1a94b9db4c07f51",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-12-01T07:08:51.353Z",
+      "finishedAt": "2026-12-01T07:09:04.923Z",
+      "durationMs": 13545.815875,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-play-world-20261201f.json",
+        "sha256": "cfaae6b22f3cbf04d32df7ad5b66154f3b69d78ca175324490e35f5560f76e39"
+      }
+    },
+    {
+      "id": "668695ab-47c7-4478-8ad1-ffad3d29c1ce",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "d4081bd6ae9ed66fefe5b509735e41bb05d8c24adfcfb24c2d3d22230302dd3b",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-12-01T07:09:05.575Z",
+      "finishedAt": "2026-12-01T07:09:43.895Z",
+      "durationMs": 38289.476125,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-play-immersive-20261201f.json",
+        "sha256": "c935ff7d197f3011797a78a98d30e0e05e8dff0080a908fda83d92178a0535d4"
+      }
+    },
+    {
+      "id": "b18f9d0b-1c43-43af-b2e5-60aeae63b706",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "e35253cf3988eae365eabf9816a9701313ecd041e9c021fb5cc80729a8ac92d6",
+      "category": "lint",
+      "executable": "python3",
+      "startedAt": "2026-12-01T07:28:44.565Z",
+      "finishedAt": "2026-12-01T07:28:47.221Z",
+      "durationMs": 2621.967125,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-static-20261201a.json",
+        "sha256": "5947844b686760a74b03d740c74567f77f2f8d1ba018a51d4437766b968e3dac"
+      }
+    },
+    {
+      "id": "047fd136-2481-4eed-a10f-d05e896cdce9",
+      "runId": null,
+      "stageId": "apply",
+      "attemptId": "5b0af9e2-93c8-4a75-8ad7-98e2230be970",
+      "commandDigest": "f34ef36a580cb02312f2f01b062750cd217fe53b579546ce9e39c9d9356e1721",
+      "category": "test",
+      "executable": "python3",
+      "startedAt": "2026-12-01T07:34:40.186Z",
+      "finishedAt": "2026-12-01T07:34:41.786Z",
+      "durationMs": 1566.465916,
+      "exitCode": 0,
+      "signal": null,
+      "errorCode": null,
+      "receipt": {
+        "path": "measurements/joyful-freeze-audit-20261201a.json",
+        "sha256": "d62f5ae49f6c63af1e90151106370198df7f6b7fb2b1516a3af37e878ec94a6c"
       }
     }
   ]

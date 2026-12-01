@@ -1,5 +1,6 @@
 using System;
 using System.IO;
+using System.Collections.Generic;
 using UnityEngine;
 namespace OceanAngler
 {
@@ -12,6 +13,12 @@ namespace OceanAngler
         public string Notice { get; private set; }
         public bool RestReminder { get; private set; }
         public bool DeveloperMode => Progress!=null&&Progress.DeveloperMode;
+        public bool EasyFishing => Progress!=null&&(Progress.Data.settings.assisted||!Progress.Data.tutorialComplete);
+        public int TripCatches {get;private set;}
+        public int TripSpecies => tripSpecies.Count;
+        public bool Continuing => nextCastDelay>0;
+        readonly HashSet<string> tripSpecies=new HashSet<string>();
+        float nextCastDelay;
         public bool DeveloperProfileNeedsAttention { get; private set; }
         public event Action Changed;
         public event Action<CatchRecord> Released;
@@ -35,8 +42,14 @@ namespace OceanAngler
         void Update()
         {
             if (Progress.RequiresRecovery || Session.Paused) return;
+            if(nextCastDelay>0)
+            {
+                nextCastDelay-=Mathf.Min(Time.unscaledDeltaTime,.25f);
+                if(nextCastDelay<=0){nextCastDelay=0;if(Session.Phase==FishingPhase.Ready)Cast(.6f);}
+            }
             accumulator += Mathf.Min(Time.unscaledDeltaTime, 0.25f);
             while (accumulator >= 1f/30) { Session.Tick(1f/30, Reeling); accumulator -= 1f/30; }
+            if(Session.Phase!=FishingPhase.Fighting)Reeling=false;
             activeTime += Time.unscaledDeltaTime;
             if (activeTime >= 900) RestReminder = true;
         }
@@ -44,18 +57,31 @@ namespace OceanAngler
         {
             if (Progress.RequiresRecovery || Session.Paused || Session.Phase!=FishingPhase.Ready) return;
             var target = EncounterSelection.Choose(Content,Progress.Data,random);
+            nextCastDelay=0;
             Session.Cast(target, Progress.Data, Content, random, power); Notice = null; Changed?.Invoke();
         }
         public void Strike() { Session.Strike(); Changed?.Invoke(); }
+        public void ToggleEasyReel()
+        {
+            if(Session.Paused||Session.Phase!=FishingPhase.Fighting||!Session.Assisted)return;
+            Reeling=!Reeling;Changed?.Invoke();
+        }
         public void HoldReel(bool value) { Reeling = value && !Session.Paused && Session.Phase == FishingPhase.Fighting; }
-        public void Pause(bool paused) { Reeling = false; accumulator = 0; Session.Paused = paused; Changed?.Invoke(); }
-        public void Release()
+        public void Pause(bool paused) { Reeling = false; nextCastDelay=0; accumulator = 0; Session.Paused = paused; Changed?.Invoke(); }
+        public void Release()=>RecordAndRelease(false);
+        public void ReleaseAndContinue()=>RecordAndRelease(true);
+        void RecordAndRelease(bool again)
         {
             if (Session.Paused || Session.Phase != FishingPhase.Landed) return;
             var caught=Session.Catch;
-            if (Try(() => { int points = Progress.Settle(caught); Notice = "已记录并放流，获得 " + points + " 研究积分"; }))
+            int points=0;
+            if (Try(() => { points = Progress.Settle(caught); Notice = "已记录并放流，获得 " + points + " 研究积分"; }))
             {
+                if(points>0){TripCatches++;tripSpecies.Add(caught.fishId);}
                 Reeling=false;Session.FinishRelease();Released?.Invoke(caught);
+                // Let the fish swim away before launching the next cast. A
+                // pause/navigation cancels this queue, including backgrounding.
+                nextCastDelay=again?2.5f:0;
             }
             Changed?.Invoke();
         }
@@ -65,7 +91,7 @@ namespace OceanAngler
             if(Progress.RequiresRecovery||encounter==null||!encounter.CanRecord||!GetComponent<GameUI>().InspectingObservation)return;
             Try(()=>{bool first=Progress.Observe(encounter.SpeciesId);Notice=first?"已记入观察图鉴，安静地和它告别吧。":"这位朋友已在观察图鉴中。";},"暂时无法保存观察记录，请重试。");
         }
-        public void ReturnToPreparation() { Session.Cancel(); Pause(false); Notice="本次鱼获已放回海中，已有记录和积分保留。"; Changed?.Invoke(); }
+        public void ReturnToPreparation() { Session.Cancel(); Pause(false);TripCatches=0;tripSpecies.Clear(); Notice="本次鱼获已放回海中，已有记录和积分保留。"; Changed?.Invoke(); }
         public void Retry() { Session.Retry(); Reeling = false; Changed?.Invoke(); }
         public void SelectHabitat(string id) { if (Session.Phase == FishingPhase.Ready) Try(() => Progress.SelectHabitat(id)); }
         public void SelectGear(string id)
@@ -92,13 +118,13 @@ namespace OceanAngler
                 else Progress.SelectDeveloperProfile(false);
                 // Only publish the selected profile and cancel the old hold
                 // after its mode choice has reached the isolated test file.
-                Progress=next;Session.Cancel();Pause(true);activeTime=0;RestReminder=false;
+                Progress=next;Session.Cancel();Pause(true);activeTime=0;RestReminder=false;TripCatches=0;tripSpecies.Clear();
                 DeveloperProfileNeedsAttention=false;
                 GetComponent<OceanWorld>()?.ResetProfilePresentation();
                 Notice=next.RequiresRecovery?next.LoadMessage:enabled?"开发者模式已开启，全部内容可体验。":"已回到正常进度，开发者测试记录单独保留。";
             },"暂时无法切换。当前模式和正常进度保留；可重试或重建测试进度。");
         }
-        public void ResetProgress() { if (Try(() => Progress.Reset())) { Session.Cancel(); Reeling = false; Notice = "已建立新存档，原始文件已保留。"; } }
+        public void ResetProgress() { if (Try(() => Progress.Reset())) { Session.Cancel(); Reeling = false;nextCastDelay=0;TripCatches=0;tripSpecies.Clear(); Notice = "已建立新存档，原始文件已保留。"; } }
         public void DismissRest() { RestReminder = false; activeTime = 0; }
         public void ClearNotice() { Notice = null; }
         bool Try(Action action,string failureNotice=null)
@@ -109,6 +135,6 @@ namespace OceanAngler
         }
         void OnApplicationFocus(bool focus) { if (!focus) Pause(true); }
         void OnApplicationPause(bool paused) { if (paused) Pause(true); }
-        void OnDisable() { Reeling = false; }
+        void OnDisable() { Reeling = false;nextCastDelay=0; }
     }
 }

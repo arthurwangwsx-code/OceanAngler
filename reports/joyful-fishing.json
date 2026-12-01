@@ -1,0 +1,78 @@
+{
+  "status": "IMPLEMENTED_LOCAL_CHECKS_PASS_NATIVE_AND_DISTRIBUTION_NOT_RUN",
+  "version": "0.2.0",
+  "build": "10",
+  "baseCommit": "ce3f37d86933d3909567f5977fb52679c60893e2",
+  "scope": "Default easy-fishing behaviour, cache/HUD/input reuse and scoped headless tests; no physical, child, final art or new TestFlight acceptance",
+  "editor": {
+    "passed": 92,
+    "receipt": "measurements/joyful-editor-20261201e.json"
+  },
+  "play": {
+    "passed": 9,
+    "suites": {
+      "play-joyful-f-tests.xml": {
+        "total": "1",
+        "passed": "1",
+        "failed": "0",
+        "duration": "190.9702521"
+      },
+      "play-immersive-f-tests.xml": {
+        "total": "6",
+        "passed": "6",
+        "failed": "0",
+        "duration": "30.0780387"
+      },
+      "play-developer-f-tests.xml": {
+        "total": "1",
+        "passed": "1",
+        "failed": "0",
+        "duration": "18.9024839"
+      },
+      "play-world-f-tests.xml": {
+        "total": "1",
+        "passed": "1",
+        "failed": "0",
+        "duration": "5.7463043"
+      }
+    }
+  },
+  "flow": {
+    "catches": 20,
+    "points": 3823,
+    "habitats": [
+      "bay",
+      "channel",
+      "slope"
+    ],
+    "minSimulationSeconds": 7.233327865600586,
+    "maxSimulationSeconds": 7.433327674865723,
+    "maximumHudRatio": 0.13908854126930237,
+    "cachedModelLimit": 4,
+    "actualModelReuses": 9,
+    "headlessPerformanceSamples": 0
+  },
+  "productionFishAssets": "Restored exactly from ce3f37d; failed low-LOD candidate and executed tools retained locally, not adopted",
+  "native": "NOT_RUN",
+  "testFlight": "NOT_UPLOADED",
+  "personalPhone": "NOT_TOUCHED",
+  "fullProductArt": "PARTIAL",
+  "documentation": "docs/52-joyful-fishing-release.md",
+  "sourceDigest": "731d13a2d718dacd48773ba92c99bcf3363619f864a60a2dc5c8833bcfb4d7b3",
+  "preFreezeAudit": {
+    "status": "PASS_SCOPED_PRE_FREEZE_AUDIT",
+    "baselineMeasurementsPreserved": 1895,
+    "endedNewMeasurementsBeforeThisAudit": 29,
+    "retainedNonzero": 6,
+    "serialAndAttemptBinding": true,
+    "receiptCommandsAndExitCodesMatched": true,
+    "originalProductionAssetsExact": [
+      "art/source/bluefin/Bluefin.blend",
+      "art/source/bluefin/build-report.json",
+      "game/Assets/OceanAngler/Art/Bluefin/Bluefin.fbx",
+      "game/Assets/OceanAngler/Resources/JournalEnvelopes.json"
+    ],
+    "failedCandidateBytesAndExecutedCoreToolsPreserved": true,
+    "globalHistoricalAudit": "NOT_CLAIMED_COMPLETE"
+  }
+}

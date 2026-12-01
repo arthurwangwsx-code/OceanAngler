@@ -62,8 +62,8 @@ namespace OceanAngler.Tests
             var s=Cast();Advance(s,8);Assert.That(s.PhaseProgress,Is.EqualTo(.5f).Within(.001f));
             s.Paused=true;Advance(s,20);Assert.That(s.PhaseProgress,Is.EqualTo(.5f).Within(.001f));
             s.Paused=false;while(s.Phase==FishingPhase.Casting)s.Tick(.05f,false);
-            Advance(s,15);Assert.That(s.Phase,Is.EqualTo(FishingPhase.Waiting));Assert.That(s.PhaseProgress,Is.EqualTo(.25f).Within(.001f));
-            s.Paused=true;Advance(s,100);Assert.That(s.PhaseProgress,Is.EqualTo(.25f).Within(.001f));
+            Advance(s,15);Assert.That(s.Phase,Is.EqualTo(FishingPhase.Waiting));Assert.That(s.PhaseProgress,Is.EqualTo(.75f/1.4f).Within(.001f));
+            s.Paused=true;Advance(s,100);Assert.That(s.PhaseProgress,Is.EqualTo(.75f/1.4f).Within(.001f));
         }
         [Test] public void EncounterStageBoundariesMeetAndMouthReachesLure()
         {
