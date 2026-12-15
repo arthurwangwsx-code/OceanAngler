@@ -12,10 +12,10 @@
 | [Apple RealityKit](https://developer.apple.com/documentation/realitykit/scene-content-models-and-meshes) | 原生 mesh/model 方案 | 作为比较，不引入首版 |
 
 ## 本机只读参考
-ToyRacer：/Users/ai/Documents/Codex/2026-11-22/3d-1-a-ios-b-3d。
+ToyRacer：~/Documents/Codex/2026-11-22/3d-1-a-ios-b-3d。
 已读 README 与工具入口：Unity 6000.3.29f1、URP、iPad 模拟器、资源与隐私验收、输入生命周期、构建产物隔离。复用流程经验，不将赛车的驾驶参数/个人设备证据移入钓鱼项目。
 
-TacticalFPS：/Users/ai/Documents/Codex/2026-11-23/3d-1-a-cs-b-c。
+TacticalFPS：~/Documents/Codex/2026-11-23/3d-1-a-cs-b-c。
 已读 AGENTS、README、tooling/README、Packages/manifest 和 App Store Connect 工具源码。可参考模块隔离、每 build 的源码/原生摘要、本人内部组和签名校验；不复制 checkout、不触碰其 WIP、不使用其 app ID。ASC实现借鉴其安全边界；当前tools/asc.py已独立实现并只接受显式环境配置，不发布旧项目工具源码、密钥、测试者或发布产物。
 
 本机核实 Xcode27.2、Unity6000.3.29f1、xcodegen/gh/ispec 存在，Apple 分发身份有效。初期gh登录问题已解除；已核实身份并按本项目授权公开OceanAngler仓库。2026-11-23移动布局与发行源码已推送master，CI通过；后续仍逐次核实目标remote和待公开范围，不把身份查询当成任意仓库的写授权。
